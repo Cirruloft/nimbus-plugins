@@ -1,0 +1,36 @@
+# filefactory.com: file pages of the current site (with a fallback to classic.filefactory.com),
+# free downloads after the site's countdown, premium downloads with an account. Ships with
+# Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "filefactory"
+name = "FileFactory"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["filefactory.com"]
+patterns = [
+  '^https?://(?:www\.|classic\.)?filefactory\.com/(?:file|image|preview|stream)/(?P<id>[a-z0-9]+)(?:/(?P<name>[^/?#]+))?',
+]
+
+[features]
+free = "supported"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '(?i)errorCode\\?"\s*:\s*\\?"(?:251|252|300|325|FILE_NOT_FOUND)\\?"'
+error = "offline"
+
+[[errors]]
+match = '(?i)errorCode\\?"\s*:\s*\\?"258\\?"'
+error = "premium_required"
+
+[[errors]]
+match = '(?i)errorCode\\?"\s*:\s*\\?"257\\?"'
+error = "unavailable"
+minutes = 10

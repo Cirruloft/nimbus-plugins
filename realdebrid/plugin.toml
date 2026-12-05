@@ -6,8 +6,8 @@
 [plugin]
 id = "realdebrid"
 name = "Real-Debrid"
-version = "1.0.0"
-api = 1
+version = "1.0.1"
+api = 2
 author = "Nimbus"
 
 [features]
