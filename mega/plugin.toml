@@ -1,0 +1,23 @@
+# mega.nz: public file and folder links. MEGA encrypts every file; the key is in the link
+# after "#", and Nimbus decrypts the file while it downloads. Uses MEGA's public API, the
+# same one the website uses. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "mega"
+name = "MEGA"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["mega.nz", "mega.co.nz", "mega.io"]
+patterns = [
+  '^https?://(?:www\.)?mega\.(?:nz|co\.nz|io)/file/(?P<id>[A-Za-z0-9_-]{8})#(?P<key>[A-Za-z0-9_-]{43})',
+  '^https?://(?:www\.)?mega\.(?:nz|co\.nz|io)/#!(?P<id>[A-Za-z0-9_-]{8})!(?P<key>[A-Za-z0-9_-]{43})',
+  '^https?://(?:www\.)?mega\.(?:nz|co\.nz|io)/folder/(?P<folder>[A-Za-z0-9_-]{8})#(?P<folder_key>[A-Za-z0-9_-]{22})(?:/file/(?P<node>[A-Za-z0-9_-]{8}))?',
+  '^https?://(?:www\.)?mega\.(?:nz|co\.nz|io)/#F!(?P<folder>[A-Za-z0-9_-]{8})!(?P<folder_key>[A-Za-z0-9_-]{22})(?:!(?P<node>[A-Za-z0-9_-]{8}))?',
+]
+
+[features]
+free = "supported"
+accounts = false

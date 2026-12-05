@@ -1,0 +1,48 @@
+# 1fichier.com: free downloads with the site's waiting time, premium downloads through the
+# documented API (https://1fichier.com/api.html). Accounts log in with an API key, which
+# premium users find in their 1fichier console under "Parameters". Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "onefichier"
+name = "1fichier"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = [
+  "1fichier.com", "alterupload.com", "cjoint.net", "desfichiers.com", "dfichiers.com",
+  "megadl.fr", "mesfichiers.org", "piecejointe.net", "pjointe.com", "tenvoi.com", "dl4free.com",
+]
+patterns = [
+  '^https?://(?:www\.)?(?:1fichier\.com|alterupload\.com|cjoint\.net|desfichiers\.com|dfichiers\.com|megadl\.fr|mesfichiers\.org|piecejointe\.net|pjointe\.com|tenvoi\.com|dl4free\.com)/\?(?P<id>[a-z0-9]{5,40})',
+  '^https?://(?P<id>[a-z0-9]{5,40})\.(?:1fichier\.com|alterupload\.com|cjoint\.net|desfichiers\.com|dfichiers\.com|megadl\.fr|mesfichiers\.org|piecejointe\.net|pjointe\.com|tenvoi\.com|dl4free\.com)/?(?:$|[?#])',
+]
+
+[features]
+free = "supported"
+accounts = true
+
+[limits]
+# Guests get one connection and cannot resume.
+free_connections = 1
+
+[[errors]]
+match = '(?i)(?:The requested file (?:has been deleted|does not exist|could not be found)|Le fichier demandé n.existe pas|File not found|Bad file|This file has been removed)'
+error = "offline"
+
+[[errors]]
+match = '(?i)You must wait (\d+) minutes?'
+error = "wait"
+minutes_group = 1
+
+[[errors]]
+match = '(?i)(?:you can download only one file at a time|Without (?:a )?premium (?:status|account), you can only download one file at a time)'
+error = "wait"
+minutes = 5
+
+[[errors]]
+match = '(?i)(?:professional infrastructure detected|Access to download is restricted|not allowed from your country)'
+error = "unavailable"
+minutes = 120

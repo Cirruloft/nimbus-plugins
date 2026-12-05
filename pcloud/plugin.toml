@@ -1,0 +1,19 @@
+# pCloud: shared files and folders through the public API (https://docs.pcloud.com).
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "pcloud"
+name = "pCloud"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["pcloud.link", "pcloud.com"]
+patterns = [
+  '^https?://(?P<region>u|e|my|e1)\.pcloud\.(?:link|com)/publink/show\?(?:[^#]*&)?code=(?P<code>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "supported"
+accounts = false

@@ -1,0 +1,268 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "id": "anticaptcha",
+      "name": "Anti-Captcha",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "anticaptcha/",
+      "manifest_sha256": "7c650b2adf95e7ec62d8eb3785954c702a49da1f7ee846ab020b5686c7355e1b",
+      "script_sha256": "f7b76b8fda7ba27fd0d774e3dd515818ca30007ae648513a0d8762ca921a751e"
+    },
+    {
+      "id": "archiveorg",
+      "name": "Internet Archive",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "archive.org"
+      ],
+      "path": "archiveorg/",
+      "manifest_sha256": "bd0d83153f6ba6d200def51f748b820e7a360d6694c47a89b7c40a0d8f3d3475",
+      "script_sha256": "e9354ac41b892608c1723681180e287cbb80fa89b0cc2cf2cd5d575fbefa3535"
+    },
+    {
+      "id": "buzzheavier",
+      "name": "Buzzheavier",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "buzzheavier.com",
+        "bzzhr.co",
+        "fuckingfast.net",
+        "fuckingfast.co"
+      ],
+      "path": "buzzheavier/",
+      "manifest_sha256": "39443caa738307b67e789c33accfb9a0536cfe2f544288c4f78a5d1baa21c3fd",
+      "script_sha256": "e59f9fc7e5eb3f16bd147b3248c08ff67476eb1e01837524314342a62d4268d6"
+    },
+    {
+      "id": "capsolver",
+      "name": "CapSolver",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "capsolver/",
+      "manifest_sha256": "e442931738df1f7fe8dbaee8ae5c98c8652bb9056b1efd9a95c95c20eed34c7c",
+      "script_sha256": "db339ca2ef777e2cd7576557b00aeabc444de9305d348176a1265d368f66db35"
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "dropbox.com"
+      ],
+      "path": "dropbox/",
+      "manifest_sha256": "ab50959fb7a517fd5eae466bf688fa03779ea068083d54298613668b7615b446",
+      "script_sha256": "ea1239d442d880f2ac91d753f63e717e728aaaac4ebe5130fac9eb452bc1cbb7"
+    },
+    {
+      "id": "filesmonster",
+      "name": "FilesMonster",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "filesmonster.com"
+      ],
+      "path": "filesmonster/",
+      "manifest_sha256": "52e8868ea345152d7952944ac2927df01fef366c106a08ade698eca3651fe36b",
+      "script_sha256": "3434092c13f6c592d6d0682141def6de170a7fdc36e089d4c30e4a7c69c644c7"
+    },
+    {
+      "id": "googledrive",
+      "name": "Google Drive",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "drive.google.com",
+        "drive.usercontent.google.com",
+        "docs.google.com"
+      ],
+      "path": "googledrive/",
+      "manifest_sha256": "5de94fdd711efc7c6586587dea804471c595b67fba46118ebf1700c838bd7b44",
+      "script_sha256": "a272282a6b599c18eeef470082a9af28f82dd671437bbe561cf1df93a15a5846"
+    },
+    {
+      "id": "krakenfiles",
+      "name": "Krakenfiles",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "krakenfiles.com"
+      ],
+      "path": "krakenfiles/",
+      "manifest_sha256": "5e0ce2df6ef91edc4350f889e345b48095266e12553050a5a4c53425f3b922e8",
+      "script_sha256": "f9f3d965972bb66beb480e19b1691dc1db8a63637d4a5c0a7b5aeef60a32ed22"
+    },
+    {
+      "id": "mediafire",
+      "name": "MediaFire",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "mediafire.com"
+      ],
+      "path": "mediafire/",
+      "manifest_sha256": "64c2c08a52cc04224ad747ecb69086d35c6365edf79482e565dfa47d29a64976",
+      "script_sha256": "5734e34a5251b9b447b569ecc4400ff9a79cb1134c549155ec1e216a51b18505"
+    },
+    {
+      "id": "mega",
+      "name": "MEGA",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "mega.nz",
+        "mega.co.nz",
+        "mega.io"
+      ],
+      "path": "mega/",
+      "manifest_sha256": "26a4251e5fed0640ad8f4fe8c22171b3629fd24ba283e79cbe3e5ecee759e85e",
+      "script_sha256": "1cdada4caa3b763f2ede9e881ac5277c920329cf379bc3a782ece8c7adb9090c"
+    },
+    {
+      "id": "nitroflare",
+      "name": "Nitroflare",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "nitroflare.com",
+        "nitroflare.net",
+        "nitro.download"
+      ],
+      "path": "nitroflare/",
+      "manifest_sha256": "7fc29f5450e549df1b8c12a0e719d914a1ddd29b2caa4fa9c17c11c72376b82c",
+      "script_sha256": "4ef12df2d6895e7e3603f58a8230d21854e08cc1916fcf4db4a386c6a2f54132"
+    },
+    {
+      "id": "onefichier",
+      "name": "1fichier",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "1fichier.com",
+        "alterupload.com",
+        "cjoint.net",
+        "desfichiers.com",
+        "dfichiers.com",
+        "megadl.fr",
+        "mesfichiers.org",
+        "piecejointe.net",
+        "pjointe.com",
+        "tenvoi.com",
+        "dl4free.com"
+      ],
+      "path": "onefichier/",
+      "manifest_sha256": "601d6163e5b98c7ffb4ea44fb58480ef60b2f58eb4415f559b1a546f30294d01",
+      "script_sha256": "6871296933af321d851fde8682cb4c0b6a9a335ce0c2023b2909bd6ff07a98a0"
+    },
+    {
+      "id": "pcloud",
+      "name": "pCloud",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "pcloud.link",
+        "pcloud.com"
+      ],
+      "path": "pcloud/",
+      "manifest_sha256": "61e08becb3a86d7cf5042c09ac306fa940a2c22d56aaa2fc0bba92c0fa34d864",
+      "script_sha256": "dfbdf26648967abdc9aba61ce33bb1a6d78a59c5ae7555e07c1c8c36bce64ea6"
+    },
+    {
+      "id": "pixeldrain",
+      "name": "Pixeldrain",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "pixeldrain.com",
+        "pixeldrain.net"
+      ],
+      "path": "pixeldrain/",
+      "manifest_sha256": "a21378c36b8150083a464a35d29ff17c77dcdfc9494d3806aa2864f6d85b7b68",
+      "script_sha256": "c15e180c3e4525f36271068f25713f788625873e29b2c2b7fd16c46249f1c5f1"
+    },
+    {
+      "id": "rapidgator",
+      "name": "Rapidgator",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "rapidgator.net",
+        "rg.to",
+        "rapidgator.asia"
+      ],
+      "path": "rapidgator/",
+      "manifest_sha256": "08ff65098eb8e907046b7c1089c6608d29cb77448df372cccbca5b80f9a6aef6",
+      "script_sha256": "54c0d272a7c23f37b021cd2fa52ba34891e9b364421e9198255496782e21b40c"
+    },
+    {
+      "id": "realdebrid",
+      "name": "Real-Debrid",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "realdebrid/",
+      "manifest_sha256": "d8d12e2d91ffa66d5b4973abeca78586b043914b73c769b4610cab62d58f8697",
+      "script_sha256": "2d09f2e1110c34997c23ad94bfd3f55865a9bc5ab1782497344d1551bf63ec31"
+    },
+    {
+      "id": "twitter",
+      "name": "X (Twitter)",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "x.com",
+        "twitter.com"
+      ],
+      "path": "twitter/",
+      "manifest_sha256": "42a0d741bdce1986b3a3d87f4938975ae577781062e2088175561c2f28cb5b57",
+      "script_sha256": "36d647aab37045c726f2466695a6a3d1a09a40473b70f646424fe379e6f1e63a"
+    },
+    {
+      "id": "twocaptcha",
+      "name": "2Captcha",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "twocaptcha/",
+      "manifest_sha256": "e618a4a859ddb790f39d377bc933fe353800dc9bb9e73f5c4f9f0beb09fe8f4a",
+      "script_sha256": "95365324a90cc3cebe1635a6b0ffa9fe405aa874152e547da8b4bfd8af6ee88e"
+    },
+    {
+      "id": "vimeo",
+      "name": "Vimeo",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "vimeo.com"
+      ],
+      "path": "vimeo/",
+      "manifest_sha256": "c5c7acddbf91d15fc523f7d6dcc2de4f1006a7f2b8d1a853a29816e0371a14ac",
+      "script_sha256": "8c2607cf662b7d78cf57446f07092d74af8bfc4cfca6aa3ed7a122b412af543b"
+    }
+  ]
+}

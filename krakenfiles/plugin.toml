@@ -1,0 +1,21 @@
+# krakenfiles.com: free downloads after a Cloudflare Turnstile check the user solves.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "krakenfiles"
+name = "Krakenfiles"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["krakenfiles.com"]
+patterns = ['^https?://(?:www\.)?krakenfiles\.com/view/(?P<id>[A-Za-z0-9]+)']
+
+[features]
+free = "captcha"
+accounts = false
+
+[[errors]]
+match = '(?i)<title>\s*(?:404|File not found|Page not found)'
+error = "offline"

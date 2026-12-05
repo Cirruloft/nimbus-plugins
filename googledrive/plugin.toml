@@ -1,0 +1,27 @@
+# Google Drive: shared files and folders. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "googledrive"
+name = "Google Drive"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["drive.google.com", "drive.usercontent.google.com", "docs.google.com"]
+patterns = [
+  '^https?://(?:drive|docs)\.google\.com/(?:a/[^/]+/)?file/d/(?P<id>[A-Za-z0-9_-]{10,})',
+  '^https?://(?:drive|docs)\.google\.com/(?:open|uc)\?(?:[^#]*&)?id=(?P<id>[A-Za-z0-9_-]{10,})',
+  '^https?://drive\.usercontent\.google\.com/download\?(?:[^#]*&)?id=(?P<id>[A-Za-z0-9_-]{10,})',
+  '^https?://drive\.google\.com/(?:a/[^/]+/)?drive/(?:u/\d+/)?folders/(?P<folder>[A-Za-z0-9_-]{10,})',
+  '^https?://drive\.google\.com/embeddedfolderview\?(?:[^#]*&)?id=(?P<folder>[A-Za-z0-9_-]{10,})',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)Too many users have viewed or downloaded this file recently|Download quota exceeded|exceeded the download quota'
+error = "unavailable"
+minutes = 60

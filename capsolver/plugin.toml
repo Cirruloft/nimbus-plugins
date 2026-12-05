@@ -1,0 +1,19 @@
+# CapSolver: a captcha-solving service. With an account (the API key from https://dashboard.capsolver.com),
+# it answers the reCAPTCHA v2 and Turnstile captchas of free downloads before Nimbus asks
+# the user, through the documented createTask API (https://docs.capsolver.com). Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "capsolver"
+name = "CapSolver"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+captchas = ["recaptcha_v2", "turnstile"]
+
+[permissions]
+hosts = ["api.capsolver.com"]

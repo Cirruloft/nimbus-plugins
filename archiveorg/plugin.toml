@@ -1,0 +1,20 @@
+# archive.org (Internet Archive): single files and whole items. Uses the public metadata API
+# (https://archive.org/developers/). Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "archiveorg"
+name = "Internet Archive"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["archive.org"]
+patterns = [
+  '^https?://(?:www\.)?archive\.org/download/(?P<item>[A-Za-z0-9._-]+)/(?P<path>[^?#]+)',
+  '^https?://(?:www\.)?archive\.org/(?:details|download)/(?P<folder>[A-Za-z0-9._-]+)/?(?:[?#]|$)',
+]
+
+[features]
+free = "supported"
+accounts = false

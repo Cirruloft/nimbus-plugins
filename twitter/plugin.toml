@@ -1,0 +1,23 @@
+# x.com (Twitter): videos, GIFs and photos of public posts through the embed (syndication)
+# data that embedded posts load. Videos come as MP4 in the highest bitrate. Ships with
+# Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "twitter"
+name = "X (Twitter)"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["x.com", "twitter.com"]
+patterns = [
+  '^https?://(?:(?:www|mobile)\.)?(?:x|twitter)\.com/(?P<user>[A-Za-z0-9_]{1,20})/status/(?P<id>[0-9]{5,25})(?:/(?:video|photo)/(?P<index>[0-9]))?',
+]
+
+[permissions]
+hosts = ["cdn.syndication.twimg.com"]
+
+[features]
+free = "supported"
+accounts = false

@@ -1,0 +1,62 @@
+# filesmonster.com: link check, accounts (premium end, daily traffic), premium downloads and
+# free downloads with a reCAPTCHA the user solves. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "filesmonster"
+name = "FilesMonster"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["filesmonster.com"]
+patterns = ['^https?://(?:[a-z0-9-]+\.)*filesmonster\.com/download\.php\?(?:[^#]*&)?id=(?P<id>[^&#]+)']
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+# The free server sends each part over a single connection.
+free_connections = 1
+
+# Page texts that mean an error, checked on the download page and every free step.
+
+[[errors]]
+match = '(?i)>\s*(?:File was deleted by owner|File not found|The link could not be decoded)|can be accessed at the|>\s*You do not have permission to access the requested resource|Perhaps your IP address is blocked'
+error = "offline"
+
+[[errors]]
+match = "Download not available at the moment"
+error = "unavailable"
+minutes = 120
+
+[[errors]]
+match = '(?:You can wait for the start of downloading |is already in use |You can start new download in |will be available for (?:free )?download in |Next (?:free )?download will be available in )(\d+)'
+error = "wait"
+minutes_group = 1
+
+[[errors]]
+match = "Minimum interval between free downloads is 45 minutes"
+error = "wait"
+minutes = 45
+
+[[errors]]
+match = "Respectfully yours Admin"
+error = "wait"
+minutes = 30
+
+[[errors]]
+match = "You need Premium membership to download"
+error = "premium_required"
+
+# The poster of the embedded filesmonster player that some sites show next to the download
+# button: drawn inside the page's own <div id="fm-player">, or named by the URL of a player
+# frame, whose page draws it with JavaScript.
+
+[[crawler.player]]
+marker = '''(?i)\bid\s*=\s*["']?fm-player\b'''
+
+[[crawler.frame_poster]]
+path = '/player/'
+poster = "https://photosex.biz/imager/h_{q|360}/{pic1}"

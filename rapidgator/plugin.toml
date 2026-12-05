@@ -1,0 +1,21 @@
+# rapidgator.net: premium downloads through the documented API v2
+# (https://rapidgator.net/article/api). Free downloads need the website, which turns away
+# most automated clients, so the plugin only offers premium accounts. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "rapidgator"
+name = "Rapidgator"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["rapidgator.net", "rg.to", "rapidgator.asia"]
+patterns = [
+  '^https?://(?:www\.)?(?:rapidgator\.(?:net|asia)|rg\.to)/file/(?P<id>[0-9a-f]{32}|\d+)(?:/(?P<name>[^/?#]+?)(?:\.html)?)?(?:$|[/?#])',
+]
+
+[features]
+free = "none"
+accounts = true

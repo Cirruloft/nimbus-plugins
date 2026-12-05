@@ -1,0 +1,19 @@
+# Anti-Captcha: a captcha-solving service. With an account (the API key from https://anti-captcha.com/clients/settings/apisetup),
+# it answers the reCAPTCHA v2 and Turnstile captchas of free downloads before Nimbus asks
+# the user, through the documented createTask API (https://anti-captcha.com/apidoc). Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "anticaptcha"
+name = "Anti-Captcha"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+captchas = ["recaptcha_v2", "turnstile"]
+
+[permissions]
+hosts = ["api.anti-captcha.com"]

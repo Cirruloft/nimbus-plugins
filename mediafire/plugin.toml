@@ -1,0 +1,26 @@
+# mediafire.com: files and folders. Names, sizes and folder contents come from the public
+# API (https://www.mediafire.com/developers/), the file URL from the download page.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "mediafire"
+name = "MediaFire"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["mediafire.com"]
+patterns = [
+  '^https?://(?:www\.)?mediafire\.com/(?:file|file_premium|view|download)/(?P<key>[A-Za-z0-9]+)',
+  '^https?://(?:www\.)?mediafire\.com/(?:download\.php)?\?(?P<key>[A-Za-z0-9]{11,15})(?:$|[&/#])',
+  '^https?://(?:www\.)?mediafire\.com/folder/(?P<folder>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)<title>\s*(?:File Removed|Error)|class="error(?:Box|Header)"'
+error = "offline"

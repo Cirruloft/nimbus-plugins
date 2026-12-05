@@ -1,0 +1,26 @@
+# vimeo.com: public and unlisted videos through the player configuration the embed player
+# loads. Downloads the HLS stream in the best quality; Nimbus joins video and audio with
+# FFmpeg. Private and DRM-protected videos are not supported (many newer Vimeo videos use
+# DRM). Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "vimeo"
+name = "Vimeo"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["vimeo.com"]
+patterns = [
+  '^https?://(?:www\.)?vimeo\.com/(?:channels/[A-Za-z0-9_-]+/|groups/[A-Za-z0-9_-]+/videos/|album/[0-9]+/video/|video/)?(?P<id>[0-9]{5,12})(?:/(?P<hash>[0-9a-f]{6,20}))?(?:$|[/?#])',
+  '^https?://player\.vimeo\.com/video/(?P<id>[0-9]{5,12})(?:\?(?:.*&)?h=(?P<hash>[0-9a-f]{6,20}))?',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)(?:Sorry, we couldn.t find that page|This video does not exist|VideoNotFound)'
+error = "offline"

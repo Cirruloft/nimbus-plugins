@@ -1,0 +1,23 @@
+# Dropbox: shared files, and shared folders as one zip file. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "dropbox"
+name = "Dropbox"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["dropbox.com"]
+patterns = [
+  '^https?://(?:www\.)?dropbox\.com/(?:s|sh|scl/fi|scl/fo)/[A-Za-z0-9]+',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[permissions]
+# Dropbox serves the files themselves from its content servers.
+hosts = ["*.dropboxusercontent.com"]

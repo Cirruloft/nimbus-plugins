@@ -1,0 +1,20 @@
+# pixeldrain.com: files and lists through the public API (https://pixeldrain.com/api).
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "pixeldrain"
+name = "Pixeldrain"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["pixeldrain.com", "pixeldrain.net"]
+patterns = [
+  '^https?://(?:www\.)?pixeldrain\.(?:com|net)/(?:u|api/file)/(?P<id>[A-Za-z0-9]+)',
+  '^https?://(?:www\.)?pixeldrain\.(?:com|net)/l/(?P<list>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "supported"
+accounts = false

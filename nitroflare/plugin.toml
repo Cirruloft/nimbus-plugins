@@ -1,0 +1,34 @@
+# nitroflare.com: file info through the public API (https://nitroflare.com/member?s=api),
+# free downloads with the site's waiting time and an hCaptcha the user solves, premium
+# downloads through the API with the account's premium key. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "nitroflare"
+name = "Nitroflare"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["nitroflare.com", "nitroflare.net", "nitro.download"]
+patterns = [
+  '^https?://(?:www\.)?(?:nitroflare\.(?:com|net)|nitro\.download)/(?:view|watch)/(?P<id>[A-Z0-9]{6,32})',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+# Guests get one connection and cannot resume.
+free_connections = 1
+
+[[errors]]
+match = '(?i)You have to wait (\d+) minutes'
+error = "wait"
+minutes_group = 1
+
+[[errors]]
+match = '(?i)(?:This file has been removed|File doesn.t exist)'
+error = "offline"

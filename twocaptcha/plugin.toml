@@ -1,0 +1,19 @@
+# 2Captcha: a captcha-solving service. With an account (the API key from https://2captcha.com/enterpage),
+# it answers the reCAPTCHA v2 and Turnstile captchas of free downloads before Nimbus asks
+# the user, through the documented createTask API (https://2captcha.com/api-docs). Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "twocaptcha"
+name = "2Captcha"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+captchas = ["recaptcha_v2", "turnstile"]
+
+[permissions]
+hosts = ["api.2captcha.com"]

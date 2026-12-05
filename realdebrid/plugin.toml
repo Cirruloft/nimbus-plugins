@@ -1,0 +1,19 @@
+# Real-Debrid (real-debrid.com): a multihoster. A premium account downloads the links of many
+# other hosters through the documented REST API (https://api.real-debrid.com/). Accounts log
+# in with the private API token from https://real-debrid.com/apitoken. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "realdebrid"
+name = "Real-Debrid"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+multihost = true
+
+[permissions]
+hosts = ["api.real-debrid.com"]
