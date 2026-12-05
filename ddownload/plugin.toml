@@ -5,8 +5,8 @@
 [plugin]
 id = "ddownload"
 name = "DDownload"
-version = "1.0.0"
-api = 2
+version = "1.0.1"
+api = 3
 author = "Nimbus"
 
 [links]
