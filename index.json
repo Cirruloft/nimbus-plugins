@@ -149,8 +149,8 @@
     {
       "id": "keeplinks",
       "name": "Keeplinks",
-      "version": "1.0.0",
-      "api": 1,
+      "version": "1.1.0",
+      "api": 3,
       "author": "Nimbus",
       "domains": [
         "keeplinks.org",
@@ -160,8 +160,8 @@
         "kprotector.com"
       ],
       "path": "keeplinks/",
-      "manifest_sha256": "03bdbc22b4b931df8e8fb274dd203256f4fc96c2ed71efb514a4a9cba093fae0",
-      "script_sha256": "eafdee90c90af954d0aa07a937312f3d8cfc6dc6cb4bcdad6284e0ad038e83c9"
+      "manifest_sha256": "d5f8c97b83db3702cc2943a71cd572f4ff6be76fbd98ab9b910a39f41738d565",
+      "script_sha256": "e7207a3fbd9fea4fd7bdc3012c4d5d75915a74d2e694403096973f615b5ff05d"
     },
     {
       "id": "krakenfiles",

@@ -2,10 +2,14 @@
 --
 -- Protected page -> form "frmprotect" with a reCAPTCHA or hCaptcha -> the user solves it ->
 -- the answer page lists the links in "Live Link" and "Direct Link" blocks (elements with the
--- class "numlive nodisplay" or "numdirect nodisplay"). Pages that ask for a password are not
--- supported yet.
+-- class "numlive nodisplay" or "numdirect nodisplay"). A page protected by a password has a
+-- "link-password" field in the same form: the user types it (`ask.password`), up to
+-- `PASSWORD_TRIES` times.
 
 local SITE = "https://www.keeplinks.org"
+
+-- How often the user may type a wrong password before the page fails.
+local PASSWORD_TRIES = 3
 
 local OWN = { "keeplinks.org", "keeplinks.me", "keeplinks.eu", "keeplinks.co", "kprotector.com" }
 
@@ -67,10 +71,16 @@ function folder(link)
 	if page.status >= 400 then
 		fail.unexpected_status(page.status)
 	end
+	local tries = 0
 	local protect = form.find(page, "frmprotect")
-	if protect then
-		if protect:get("link-password") ~= nil or page:contains('name="link-password"') then
-			fail.unavailable("Keeplinks: links behind a password are not supported yet", 60)
+	while protect do
+		local locked = protect:get("link-password") ~= nil or page:contains('name="link-password"')
+		if locked then
+			if tries >= PASSWORD_TRIES then
+				fail.password_required()
+			end
+			protect:set("link-password", ask.password(page.url, { wrong = tries > 0 }))
+			tries += 1
 		end
 		local field, answer = solve(page)
 		if field then
@@ -78,7 +88,8 @@ function folder(link)
 		end
 		page = http.submit(protect)
 		errors.check(page)
-		if form.find(page, "frmprotect") then
+		protect = form.find(page, "frmprotect")
+		if protect and not locked then
 			fail.captcha_cancelled()
 		end
 	end

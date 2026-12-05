@@ -1,11 +1,11 @@
 # keeplinks.org (also .me, .eu, .co and kprotector.com): a link protector. Its pages hide the
-# links of other hosters behind a form with a captcha. Ships with Nimbus; see docs/plugins.md.
+# links of other hosters behind a form with a captcha and, if the uploader chose one, a password. Ships with Nimbus; see docs/plugins.md.
 
 [plugin]
 id = "keeplinks"
 name = "Keeplinks"
-version = "1.0.0"
-api = 1
+version = "1.1.0"
+api = 3
 author = "Nimbus"
 
 [links]
