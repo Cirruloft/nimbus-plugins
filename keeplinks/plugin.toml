@@ -1,0 +1,23 @@
+# keeplinks.org (also .me, .eu, .co and kprotector.com): a link protector. Its pages hide the
+# links of other hosters behind a form with a captcha. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "keeplinks"
+name = "Keeplinks"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["keeplinks.org", "keeplinks.me", "keeplinks.eu", "keeplinks.co", "kprotector.com"]
+patterns = [
+  '^https?://(?:www\.)?(?:keeplinks\.(?:org|me|eu|co)|kprotector\.com)/(?P<kind>p|d)\d*/(?P<id>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "captcha"
+accounts = false
+
+[[errors]]
+match = '(?i)link (?:does not exist|not found|has been deleted)'
+error = "offline"

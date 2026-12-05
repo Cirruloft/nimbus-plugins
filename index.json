@@ -147,6 +147,23 @@
       "script_sha256": "19430a59399e970528d84c1e41d33a66d893349de8f05d36f1756ae176097934"
     },
     {
+      "id": "keeplinks",
+      "name": "Keeplinks",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "keeplinks.org",
+        "keeplinks.me",
+        "keeplinks.eu",
+        "keeplinks.co",
+        "kprotector.com"
+      ],
+      "path": "keeplinks/",
+      "manifest_sha256": "03bdbc22b4b931df8e8fb274dd203256f4fc96c2ed71efb514a4a9cba093fae0",
+      "script_sha256": "eafdee90c90af954d0aa07a937312f3d8cfc6dc6cb4bcdad6284e0ad038e83c9"
+    },
+    {
       "id": "krakenfiles",
       "name": "Krakenfiles",
       "version": "1.0.0",
@@ -224,6 +241,20 @@
       "path": "onefichier/",
       "manifest_sha256": "601d6163e5b98c7ffb4ea44fb58480ef60b2f58eb4415f559b1a546f30294d01",
       "script_sha256": "6871296933af321d851fde8682cb4c0b6a9a335ce0c2023b2909bd6ff07a98a0"
+    },
+    {
+      "id": "ouo",
+      "name": "ouo.io",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "ouo.io",
+        "ouo.press"
+      ],
+      "path": "ouo/",
+      "manifest_sha256": "c7a3fdd5d8cf4cc566f68564cc283915b4097a9c2a6f9e0ace21a77197939b63",
+      "script_sha256": "044cf8f6cf6e01f505b58c2f8d74cc06925d3820ef230b5223e29b370743d4c1"
     },
     {
       "id": "pcloud",

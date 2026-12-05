@@ -1,0 +1,23 @@
+# ouo.io and ouo.press: a link shortener that shows a captcha before it lets the visitor go
+# on to the link. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "ouo"
+name = "ouo.io"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["ouo.io", "ouo.press"]
+patterns = [
+  '^https?://(?:www\.)?ouo\.(?:io|press)/(?:go/|qs/)?(?P<id>[A-Za-z0-9]+)/?(?:\?(?:[^#]*&)?s=(?P<target>[^&#]+))?',
+]
+
+[features]
+free = "captcha"
+accounts = false
+
+[[errors]]
+match = 'class="no-found"'
+error = "offline"
