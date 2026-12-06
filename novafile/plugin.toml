@@ -1,0 +1,43 @@
+# novafile.org (also novafile.com): an XFileSharing site. Free downloads with the site's countdown
+# and captcha, premium downloads with an account. The steps are in the bundled xfilesharing
+# library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "novafile"
+name = "Novafile"
+version = "1.0.0"
+api = 5
+author = "Nimbus"
+
+[links]
+domains = ["novafile.org", "novafile.com"]
+patterns = [
+  '^https?://(?:www\.)?(?:novafile\.org|novafile\.com)/(?:embed-)?(?P<id>[a-z0-9]{12,})(?:[/.?#]|$)',
+  '^https?://(?:www\.)?(?:novafile\.org|novafile\.com)/file/(?P<id>[a-z0-9]{8,})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = 'id="file-not-found"'
+error = "offline"
+
+[[errors]]
+match = 'You have reached the daily download limit'
+error = "wait"
+minutes = 45
+
+[[errors]]
+match = 'We have detected an unusual activity from multiple IPs using your account|Your account has been temporarily suspended|Please check your email and follow the link that has been sent to you to reactivate'
+error = "account_unavailable"
+minutes = 10
+
+[[errors]]
+match = '>\s*Wrong IP'
+error = "unavailable"
+minutes = 120

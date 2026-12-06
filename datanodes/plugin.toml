@@ -1,0 +1,28 @@
+# datanodes.to: an XFileSharing site. Free downloads with the site's countdown and captcha, premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "datanodes"
+name = "Datanodes"
+version = "1.0.0"
+api = 5
+author = "Nimbus"
+
+[links]
+domains = ["datanodes.to"]
+patterns = [
+  '^https?://(?:www\.)?datanodes\.to/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '>\s*Not allowed from domain you'
+error = "unavailable"
+minutes = 5

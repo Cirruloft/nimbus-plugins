@@ -1,0 +1,47 @@
+# filefox.cc: an XFileSharing site. Free downloads with the site's countdown and captcha, premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "filefox"
+name = "FileFox"
+version = "1.0.0"
+api = 5
+author = "Nimbus"
+
+[links]
+domains = ["filefox.cc"]
+patterns = [
+  '^https?://(?:www\.)?filefox\.cc/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = 'You have reached the daily download limit'
+error = "wait"
+minutes = 60
+
+[[errors]]
+match = '''class\s*=\s*["']paid-only["']'''
+error = "premium_required"
+
+[[errors]]
+match = 'You have reached your download limit per'
+error = "account_unavailable"
+minutes = 60
+
+[[errors]]
+match = '''You've tried to download from \d+ different IPs'''
+error = "account_unavailable"
+minutes = 60
+
+[[errors]]
+match = '>\s*Premium Account Required for VPS/VPN/Proxy|>\s*Free users are not allowed to download using VPS|>\s*Upgrade to Premium to keep usage of your VPN'
+error = "unavailable"
+minutes = 180

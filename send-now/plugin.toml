@@ -1,0 +1,43 @@
+# send.now (also send.cm, sendit.cloud, usersfiles.com, tusfiles.com, tusfiles.net, userscloud.com,
+# usercdn.com): an XFileSharing site. Free downloads with the site's countdown and captcha, premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "send-now"
+name = "Send.now"
+version = "1.0.0"
+api = 5
+author = "Nimbus"
+
+[links]
+domains = ["send.now", "send.cm", "sendit.cloud", "usersfiles.com", "tusfiles.com", "tusfiles.net", "userscloud.com", "usercdn.com"]
+patterns = [
+  '^https?://(?:www\.)?(?:send\.now|send\.cm|sendit\.cloud|usersfiles\.com|tusfiles\.com|tusfiles\.net|userscloud\.com|usercdn\.com)/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+  '^https?://(?:www\.)?(?:send\.now|send\.cm|sendit\.cloud|usersfiles\.com|tusfiles\.com|tusfiles\.net|userscloud\.com|usercdn\.com)/d/(?P<short>[A-Za-z0-9]+)(?:[/?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '>\s*The file you were looking for doesn'
+error = "offline"
+
+[[errors]]
+match = '>\s*This file is available for'
+error = "premium_required"
+
+[[errors]]
+match = '>\s*You can download up to'
+error = "wait"
+minutes = 60
+
+[[errors]]
+match = '>\s*Not allowed'
+error = "unavailable"
+minutes = 5

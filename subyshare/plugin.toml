@@ -1,0 +1,48 @@
+# subyshare.com: an XFileSharing site. Free downloads with the site's countdown and captcha,
+# premium downloads with an account. The steps are in the bundled xfilesharing library. Ships with
+# Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "subyshare"
+name = "SubyShare"
+version = "1.0.0"
+api = 5
+author = "Nimbus"
+
+[links]
+domains = ["subyshare.com"]
+patterns = [
+  '^https?://(?:www\.)?subyshare\.com/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '(?i)Sorry\s*,\s*we do not support downloading from Dedicated servers|Please download from your PC without using any above services|If this is our mistake\s*,\s*please contact'
+error = "unavailable"
+minutes = 5
+
+[[errors]]
+match = '(?i)>\s*The owner of this file blocked you to download it'
+error = "unavailable"
+minutes = 180
+
+[[errors]]
+match = '(?i)>\s*You do no have enough traffic to download this file'
+error = "unavailable"
+minutes = 5
+
+[[errors]]
+match = '>\s*You have reached downloads limit today for free type'
+error = "wait"
+minutes = 180
+
+[[errors]]
+match = '<title>\s*Expired\s</title>|>\s*Your download link is expired'
+error = "unavailable"
+minutes = 1
