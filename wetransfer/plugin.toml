@@ -1,0 +1,20 @@
+# wetransfer.com: transfers of one or more files, with a password where the sender set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "wetransfer"
+name = "WeTransfer"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["wetransfer.com", "we.tl"]
+patterns = [
+  '(?i)^https?://(?:[\w-]+\.)?wetransfer\.com/downloads/(?P<transfer>[a-f0-9]{46})/(?:(?P<recipient>[a-f0-9]{46})/)?(?P<hash>[a-f0-9]{4,12})(?:\?file=(?P<file>[a-f0-9]+))?',
+  '(?i)^https?://(?:we\.tl|(?:shorturls|go)\.wetransfer\.com)/(?P<short>[\w-]+)',
+]
+
+[features]
+free = "supported"
+accounts = false

@@ -1,0 +1,20 @@
+# transfernow.net: transfers of one or more files, with a password where the sender set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "transfernow"
+name = "TransferNow"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["transfernow.net"]
+patterns = [
+  '(?i)^https?://(?:www\.)?transfernow\.net/dl/(?P<id>[A-Za-z0-9]+)(?:/(?P<secret>[A-Za-z0-9]+))?',
+  '(?i)^https?://(?:www\.)?transfernow\.net/[a-z]{2,}/dltransfer\?utm_source=(?P<id>[A-Za-z0-9]+)(?:&utm_medium=(?P<secret>[A-Za-z0-9]+))?',
+]
+
+[features]
+free = "supported"
+accounts = false

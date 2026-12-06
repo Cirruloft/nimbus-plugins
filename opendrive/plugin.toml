@@ -1,0 +1,25 @@
+# opendrive.com (od.lk): shared files and folders.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "opendrive"
+name = "OpenDrive"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["opendrive.com", "od.lk"]
+patterns = [
+  '(?i)^https?://(?:[a-z0-9]+\.)*opendrive\.com/files\?(?P<id>[A-Za-z0-9_-]+)',
+  '(?i)^https?://od\.lk/(?:d|f)/(?P<id>[A-Za-z0-9_-]+)',
+  '(?i)^https?://(?:www\.)?opendrive\.com/folders\?(?P<folder>[A-Za-z0-9]+)',
+  '(?i)^https?://od\.lk/(?:fl|s)/(?P<folder>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[limits]
+free_connections = 1

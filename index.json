@@ -339,6 +339,20 @@
       "script_sha256": "1b77c680cf447debefe0e67fac8bbf0c67c0ccf138839c9574bce9690afec080"
     },
     {
+      "id": "box",
+      "name": "Box",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "box.com",
+        "box.net"
+      ],
+      "path": "box/",
+      "manifest_sha256": "7788b167f98656f915d25874b9e54fcd58b735a2358a920787741fbef10ae673",
+      "script_sha256": "f154d5d77c4e011dad62d35a8a95896e6683584e393c7764618f8291b61879d1"
+    },
+    {
       "id": "brainzaps",
       "name": "Brainzaps",
       "version": "1.0.0",
@@ -3018,6 +3032,22 @@
       "script_sha256": "0c10bcccaa7c9df6bed90e58ff393d06d38b5c33625bdf1013d71773f8adafed"
     },
     {
+      "id": "onedrive",
+      "name": "OneDrive",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "onedrive.live.com",
+        "skydrive.live.com",
+        "1drv.ms",
+        "sdrv.ms"
+      ],
+      "path": "onedrive/",
+      "manifest_sha256": "7c9c8232fa8e45858f45795522b27528bef6f6e3bdb7dd41a1c96af14b7a54d2",
+      "script_sha256": "0790a5fc7ac9676a4856e14a0ea21d40048a5785b1e6f3cacec220a5760ce3d4"
+    },
+    {
       "id": "onefichier",
       "name": "1fichier",
       "version": "1.0.0",
@@ -3039,6 +3069,20 @@
       "path": "onefichier/",
       "manifest_sha256": "601d6163e5b98c7ffb4ea44fb58480ef60b2f58eb4415f559b1a546f30294d01",
       "script_sha256": "6871296933af321d851fde8682cb4c0b6a9a335ce0c2023b2909bd6ff07a98a0"
+    },
+    {
+      "id": "opendrive",
+      "name": "OpenDrive",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "opendrive.com",
+        "od.lk"
+      ],
+      "path": "opendrive/",
+      "manifest_sha256": "db9485cb36c19155d16d896b335c1f38c10db89bd6ef44001ae0dd7972d35246",
+      "script_sha256": "b158df5fe0282aa29df5eb81fbef076bebb58fbf5d8b859123c347edf10704f9"
     },
     {
       "id": "ouo",
@@ -3428,6 +3472,19 @@
       "script_sha256": "756eeb25adb86342ba338aa2b55a2a8109fcdade5afa2804d4f88143b70806ff"
     },
     {
+      "id": "sendgb",
+      "name": "SendGB",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "sendgb.com"
+      ],
+      "path": "sendgb/",
+      "manifest_sha256": "7e9dcf604c2e9a4f7fb089c114416ec3aebd91f64950c617cd82bb3bcf044d0f",
+      "script_sha256": "1a6e1e4d035129af3551c2312e27f1e1f651af6575e01e97faadbe1cb35b161b"
+    },
+    {
       "id": "sendspace",
       "name": "Sendspace",
       "version": "1.0.0",
@@ -3492,6 +3549,19 @@
       "path": "silkfile/",
       "manifest_sha256": "ef6e975e6308f140e05015bb1cc61f13e5f297281957146ca2a23ab4ae6d44ed",
       "script_sha256": "a01aaa883c3b1b0e8bb64102a21476bd5ff81a0e4b92f4bad883547e5239f275"
+    },
+    {
+      "id": "sourceforge",
+      "name": "SourceForge",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "sourceforge.net"
+      ],
+      "path": "sourceforge/",
+      "manifest_sha256": "d02772f9b121eaf063cddbdccb96b59f2450561455303f1f377d4cdf244847b6",
+      "script_sha256": "fb97d49c502513444e4abaad1803219bcab184d074faac9f430fb80ec8056bf3"
     },
     {
       "id": "sqzfile",
@@ -3678,6 +3748,19 @@
       "script_sha256": "1d86f7ba578d692f03edd774202490603dc9ed25f44866dba090c02047985f0e"
     },
     {
+      "id": "swisstransfer",
+      "name": "SwissTransfer",
+      "version": "1.0.0",
+      "api": 11,
+      "author": "Nimbus",
+      "domains": [
+        "swisstransfer.com"
+      ],
+      "path": "swisstransfer/",
+      "manifest_sha256": "d8b452b1e4bb896d114c60ac4700a5527e7f8c9d02d5f66fa979f4090906e95b",
+      "script_sha256": "9c12ddd3084e2cd70f875767aaac8fb803e0ac9aa17e43361ef98b11fd73fc68"
+    },
+    {
       "id": "syncs",
       "name": "Syncs",
       "version": "1.0.0",
@@ -3848,6 +3931,19 @@
       "path": "transferio/",
       "manifest_sha256": "d6bc31e7f505255562c3ed025536016d6e762a6ac36834208b41fbe07a2586b3",
       "script_sha256": "1fd776484c17b01ea017087c05fb028423263e05851e283a06159823aeaea23d"
+    },
+    {
+      "id": "transfernow",
+      "name": "TransferNow",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "transfernow.net"
+      ],
+      "path": "transfernow/",
+      "manifest_sha256": "a54067321739ef7b1760bb8cacf50abdefd0f9983cf8abd43863a00c7a39c5b1",
+      "script_sha256": "a5234dc6293103fd8e7421ac8917da6ed2b676a494e888901c8e1b7e401cb0a2"
     },
     {
       "id": "truefile",
@@ -4903,6 +4999,20 @@
       "path": "wetafiles/",
       "manifest_sha256": "17989b5d15d8ec13c63624a176b6c0b92016b9f650094dc9a5f96bba9cfc735f",
       "script_sha256": "2cb2c7736504aacb31a6738eba1c162f01d43933807d9fa676388fe872bb9912"
+    },
+    {
+      "id": "wetransfer",
+      "name": "WeTransfer",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "wetransfer.com",
+        "we.tl"
+      ],
+      "path": "wetransfer/",
+      "manifest_sha256": "d094bfed974992fed6d07ce87c8ac98182ae2fd89e07765df570664d180f0247",
+      "script_sha256": "6b271c5c8ecb8131d38ea5c93e76ae5a40536643ff3bb2972929093c45f1c79a"
     },
     {
       "id": "wipfiles",

@@ -1,0 +1,19 @@
+# swisstransfer.com: transfers of one or more files, with a password where the sender set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "swisstransfer"
+name = "SwissTransfer"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["swisstransfer.com"]
+patterns = [
+  '(?i)^https?://(?:www\.)?swisstransfer\.com/(?P<mode>dl|d)/(?P<id>[a-z0-9-]+)(?:\?file=(?P<file>[A-Za-z0-9-]+))?',
+]
+
+[features]
+free = "supported"
+accounts = false

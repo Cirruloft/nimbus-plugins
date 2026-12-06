@@ -1,0 +1,24 @@
+# sourceforge.net: the files and folders of a project's file area.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "sourceforge"
+name = "SourceForge"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["sourceforge.net"]
+patterns = [
+  '(?i)^https?://(?:www\.)?sourceforge\.net/projects/(?P<project>[^/?#]+)/files/latest/download',
+  '(?i)^https?://(?:www\.)?sourceforge\.net/projects/(?P<project>[^/?#]+)/files/(?P<path>[^?#]+?)/download(?:[?#]|$)',
+  '(?i)^https?://(?:www\.)?sourceforge\.net/projects/(?P<project>[^/?#]+)/files(?:/(?P<dir>[^?#]*))?(?:[?#]|$)',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[limits]
+free_connections = 4

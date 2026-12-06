@@ -1,0 +1,23 @@
+# OneDrive (onedrive.live.com, 1drv.ms): files and folders shared from personal accounts.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "onedrive"
+name = "OneDrive"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["onedrive.live.com", "skydrive.live.com", "1drv.ms", "sdrv.ms"]
+patterns = [
+  '(?i)^https?://(?:[a-z0-9-]+\.)?(?:onedrive|skydrive)\.live\.com/.+',
+  '(?i)^https?://(?:1drv|sdrv)\.ms/[A-Za-z0-9&!=#.,_/-]+',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[permissions]
+hosts = ["api.onedrive.com"]

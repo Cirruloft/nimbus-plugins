@@ -1,0 +1,23 @@
+# box.com: shared files and folders, with a password where the owner set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "box"
+name = "Box"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["box.com", "box.net"]
+patterns = [
+  '(?i)^https?://(?:\w+\.)*box\.(?:com|net)/s(?:hared)?/(?P<shared>[a-z0-9]{32}|[a-z0-9]{20})(?:/(?:folder/(?P<folder>\d+)|file/(?P<file>\d+)))?',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)<title>Box \| 404 Page Not Found</title>|error_message_not_found'
+error = "offline"

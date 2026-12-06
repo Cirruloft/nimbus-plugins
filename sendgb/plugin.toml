@@ -1,0 +1,21 @@
+# sendgb.com: transfers of one or more files, with a password where the sender set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "sendgb"
+name = "SendGB"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["sendgb.com"]
+patterns = [
+  '(?i)^https?://(?:www\.)?sendgb\.com/(?:[a-z]{2}/)?download/(?P<id>[A-Za-z0-9]+)(?:\?file=(?P<file>[A-Za-z0-9_-]+))?',
+  '(?i)^https?://(?:www\.)?sendgb\.com/upload/\?utm_source=(?P<id>[A-Za-z0-9]+)',
+  '(?i)^https?://(?:www\.)?sendgb\.com/(?P<id>[A-Za-z0-9]{10,})/?$',
+]
+
+[features]
+free = "supported"
+accounts = false
