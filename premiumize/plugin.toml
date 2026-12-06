@@ -1,0 +1,18 @@
+# Premiumize (premiumize.me): a multihoster, through the bundled premiumize library. A premium
+# account downloads the links of many other hosters. Accounts log in with the API key from
+# https://www.premiumize.me/account. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "premiumize"
+name = "Premiumize"
+version = "1.0.0"
+api = 7
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+multihost = true
+
+[permissions]
+hosts = ["www.premiumize.me"]

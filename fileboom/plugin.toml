@@ -1,0 +1,22 @@
+# FileBoom (fboom.me): the JSON API of the Keep2Share family, through the bundled keep2share
+# library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "fileboom"
+name = "FileBoom"
+version = "1.0.0"
+api = 7
+author = "Nimbus"
+
+[links]
+domains = ["fboom.me", "fileboom.me"]
+patterns = [
+  # File ids have 13 characters or more; the file's name may follow.
+  '^https?://(?:[A-Za-z0-9-]+\.)?(?:fboom\.me|fileboom\.me)/(?:f|file|preview)/(?:info/)?(?P<id>[A-Za-z0-9_-]{13,})(?:/(?P<name>[^/?#]+))?',
+]
+
+[features]
+# The site hands out free links for the answer to a picture code only, which Nimbus cannot
+# ask for yet: downloads need an account.
+free = "none"
+accounts = true

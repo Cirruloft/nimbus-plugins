@@ -1,0 +1,18 @@
+# Deepbrid (deepbrid.com): a multihoster. An account downloads the links of many other
+# hosters through the site's API. Accounts log in with an API key from
+# https://www.deepbrid.com/devices. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "deepbrid"
+name = "Deepbrid"
+version = "1.0.0"
+api = 2
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+multihost = true
+
+[permissions]
+hosts = ["www.deepbrid.com", "deepbrid.com"]

@@ -41,6 +41,17 @@
       "script_sha256": "201b0c1c987304eea7fb5db866aafff292caaf82e089cbcb3323d7b304fccc65"
     },
     {
+      "id": "alldebrid",
+      "name": "AllDebrid",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "alldebrid/",
+      "manifest_sha256": "80a76580343fd708b580f68fa3e9a7ff83d1de073aa9bfba08364bfc2a03ed3e",
+      "script_sha256": "d66a6241be82c9d7a7a79d036455eb20b4dfebc7e91efcf6b735a9226934fcf3"
+    },
+    {
       "id": "anafast",
       "name": "Anafast",
       "version": "1.0.0",
@@ -477,6 +488,28 @@
       "path": "ddownload/",
       "manifest_sha256": "a49cecd262f29bde5b64d91b62b445e1dcdc573c2512e090abb0223cf9c4ffcb",
       "script_sha256": "70bf50f70a10bb8541053df37b5005d99eaafc413e1efc66254b36a7ce2a28ab"
+    },
+    {
+      "id": "debridlink",
+      "name": "Debrid-Link",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "debridlink/",
+      "manifest_sha256": "583db479c91ee74a51ad71f08227465adede6176d036142160127e1b0f16992f",
+      "script_sha256": "dd86aaa65062a2de4244f96785d3f08d4c7760f0bb678a55b2365198f9b66a3c"
+    },
+    {
+      "id": "deepbrid",
+      "name": "Deepbrid",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "deepbrid/",
+      "manifest_sha256": "256a3879592ef5d91d5995bc1bf165327f35eb52eb2b58db59b466730e4b55f5",
+      "script_sha256": "83900274a1614bfbc839f939ca6bdd47334e3f4b89eaa15fdc1c167b69e6800f"
     },
     {
       "id": "deltabit",
@@ -937,6 +970,20 @@
       "path": "fileblade/",
       "manifest_sha256": "6a1a4bf0ac9bbeec4d1965d5cf7f74507b9294d7d62f97248bbc9ef426939418",
       "script_sha256": "dca8c8dc2a2dae06e5d99c2b5d2e3b646072a98f69e9ea9e52b4faf5fb2ac406"
+    },
+    {
+      "id": "fileboom",
+      "name": "FileBoom",
+      "version": "1.0.0",
+      "api": 7,
+      "author": "Nimbus",
+      "domains": [
+        "fboom.me",
+        "fileboom.me"
+      ],
+      "path": "fileboom/",
+      "manifest_sha256": "39c70db7f073b49bdb08cbe67cf49149891a9d2610f7562547e0a9d959c2d445",
+      "script_sha256": "e836130b0dc1b1c87827e1b8898c620da9547c93456ef239914285c9814597a9"
     },
     {
       "id": "filedd",
@@ -1400,6 +1447,17 @@
       "script_sha256": "3b62545ef8304888d71423b810a4486b5ce99b66bcbdf5cd97edccc97e0e3809"
     },
     {
+      "id": "highway",
+      "name": "High-Way",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "highway/",
+      "manifest_sha256": "bdf4573d264b471e3ca361510b79ae48f0c75cb8af6d9b03a967790110f6cda4",
+      "script_sha256": "1818749d7bd4b026c9a1b589fe5c8cbd1777dc6ac150f39190eb1009887c3c3d"
+    },
+    {
       "id": "hitfile",
       "name": "Hitfile",
       "version": "1.0.0",
@@ -1556,6 +1614,23 @@
       "script_sha256": "19430a59399e970528d84c1e41d33a66d893349de8f05d36f1756ae176097934"
     },
     {
+      "id": "keep2share",
+      "name": "Keep2Share",
+      "version": "1.0.0",
+      "api": 7,
+      "author": "Nimbus",
+      "domains": [
+        "k2s.cc",
+        "keep2share.cc",
+        "k2share.cc",
+        "keep2s.cc",
+        "keep2.cc"
+      ],
+      "path": "keep2share/",
+      "manifest_sha256": "c78757a110f13c5464b9b0d96502e4ba8affad66025934e3cdf9be8c7fcd4311",
+      "script_sha256": "96b4a5c193c347d190c5b6e3887c36b11af2f40f500c585b8cfda0edca0a60c6"
+    },
+    {
       "id": "keeplinks",
       "name": "Keeplinks",
       "version": "1.1.0",
@@ -1612,6 +1687,17 @@
       "path": "larhu/",
       "manifest_sha256": "f2c5bae991f9ba0299315cab6e59c86628a80740da6f13b53081e75ae3264024",
       "script_sha256": "583735c2426bc71ac23abfc34e0d942dce03b62d9643b68eb75fb839f212d09c"
+    },
+    {
+      "id": "linksnappy",
+      "name": "LinkSnappy",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "linksnappy/",
+      "manifest_sha256": "ad414c89b67ca29a64caafd695553e69d2037f1d6db5673ba716b5eb136db319",
+      "script_sha256": "2614737f244fe7efd488c1c13696ad5dcafdf633f9010e9556d5e98d884ec7e5"
     },
     {
       "id": "loadstar",
@@ -1735,6 +1821,17 @@
       "path": "megadb/",
       "manifest_sha256": "7dbfe31de8d0ab23b9586c06e7c04bc66eb90b7adcfe8a3e87c66c4c3333874a",
       "script_sha256": "17b978f4afa8c1d2fda88e913614391bce70ef2ef0037fb74f32586a18877252"
+    },
+    {
+      "id": "megadebrid",
+      "name": "Mega-Debrid",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "megadebrid/",
+      "manifest_sha256": "e12d900b50de95dcd4c920587a29ab9c4c0d0bcb8c067f77ce6aa381cc23a973",
+      "script_sha256": "d0cc69bffe0286968e2ae9235a2f0495e6dd768cb5cd276ad30d0059a8b11087"
     },
     {
       "id": "mexashare",
@@ -2084,6 +2181,28 @@
       "path": "prefiles/",
       "manifest_sha256": "faa2f80f9b6d3c063cffddccc838eb40a497098389d742094bd1571e7fc5d75a",
       "script_sha256": "79a8a51c54bcd45a5966c0cefa124b066eeb33aaa7d95a42d75bd4e077ace761"
+    },
+    {
+      "id": "premiumize",
+      "name": "Premiumize",
+      "version": "1.0.0",
+      "api": 7,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "premiumize/",
+      "manifest_sha256": "55db328f3d2761e9d843320dc0f0af6bcbe448783e0b650e7a7356907c5d864d",
+      "script_sha256": "d3d442430a8bd6ae56f929723a45a094505b5341b9e0ac218ad29fff8b0616c5"
+    },
+    {
+      "id": "premiumto",
+      "name": "Premium.to",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "premiumto/",
+      "manifest_sha256": "05ce327a89b11e0dea2d334b0cf90aafb5ecd3774b546235e3f7230ae6e3cbf7",
+      "script_sha256": "3e5f0eebe720f88298bc6fdeac3a1f5e0eba00c6ef6be459c1273b5d12f7a182"
     },
     {
       "id": "pubg-file",
@@ -2493,6 +2612,20 @@
       "script_sha256": "26e12c25079b755a0c97ca5e25369aab084018688db3443db9511214575297ab"
     },
     {
+      "id": "tezfiles",
+      "name": "TezFiles",
+      "version": "1.0.0",
+      "api": 7,
+      "author": "Nimbus",
+      "domains": [
+        "tezfiles.com",
+        "publish2.me"
+      ],
+      "path": "tezfiles/",
+      "manifest_sha256": "80d262b3859de845cc8567d38911caed8150f001b90d6cc874fe02dcadd2f907",
+      "script_sha256": "1bef03b093e3be8ed9cf6797cff1b1ffbe605919702414febf8bf664f538a6a2"
+    },
+    {
       "id": "the-tube",
       "name": "The.Tube",
       "version": "1.0.0",
@@ -2531,6 +2664,17 @@
       "path": "theuser/",
       "manifest_sha256": "c6df72dd01fca4bc50e0cecb41f82332336f3a602919aa9ad485ee669ebbc3ea",
       "script_sha256": "3bc536b420f0343dd4e3e251ce6e4e47d17767e0dcfefd4796c2fb0ad3fc2fcb"
+    },
+    {
+      "id": "torbox",
+      "name": "TorBox",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "torbox/",
+      "manifest_sha256": "c343a1b26f37bef4ad3fe7c7e6e2af5f27b1fcdf1ba00f77db9e782227de6f4d",
+      "script_sha256": "cf5d8231ec5bdc5d7475748695892bc6a15c0851905068e3c3e2f75e69f2fdef"
     },
     {
       "id": "transfaze",
@@ -3555,6 +3699,17 @@
       "path": "xxembed/",
       "manifest_sha256": "1144cd541188b7e0d3533b41795550b577a1494c6b3e45824cb654c65b31f453",
       "script_sha256": "c541e5dc8cdf33161c4b49539a869b62fb968a925924319218cc009706b12e64"
+    },
+    {
+      "id": "zevera",
+      "name": "Zevera",
+      "version": "1.0.0",
+      "api": 7,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "zevera/",
+      "manifest_sha256": "daee4532b74d6298f9de53ad5080e27bed6ab490240c3be9a9242340da680f28",
+      "script_sha256": "b29eea928396ef34fee56fb852f8552599c1c32ac8aff77e59fb5601ade86af0"
     }
   ]
 }
