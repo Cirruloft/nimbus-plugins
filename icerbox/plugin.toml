@@ -1,0 +1,17 @@
+# icerbox.com: the site's API; downloads need an account.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "icerbox"
+name = "IcerBox"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["icerbox.com"]
+patterns = ['^https?://(?:www\.)?icerbox\.com/(?P<id>[A-Z0-9]{8})/?(?:[?#]|$)']
+
+[features]
+free = "none"
+accounts = true

@@ -1,0 +1,21 @@
+# doodrive.com: free downloads through the site's chain of forms.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "doodrive"
+name = "DooDrive"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["doodrive.com"]
+patterns = ['^https?://(?:www\.)?doodrive\.com/f/(?P<id>[a-z0-9]+)']
+
+[features]
+free = "captcha"
+accounts = false
+
+[[errors]]
+match = '(?i)<title>\s*File Not Found|>\s*The file you are trying to download is no longer available|>\s*The file has expired|>\s*The file was deleted by'
+error = "offline"

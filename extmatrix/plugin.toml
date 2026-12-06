@@ -1,0 +1,17 @@
+# extmatrix.com: the site's API for file info, downloads and accounts.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "extmatrix"
+name = "ExtMatrix"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["extmatrix.com"]
+patterns = ['^https?://(?:[A-Za-z0-9]+\.)?extmatrix\.com/(?:v2/)?files/(?P<id>[A-Za-z0-9]+)']
+
+[features]
+free = "supported"
+accounts = true

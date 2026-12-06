@@ -1,0 +1,17 @@
+# zerofs.link: free downloads behind a Turnstile check.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "zerofs"
+name = "ZeroFS"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["zerofs.link"]
+patterns = ['^https?://(?:www\.)?zerofs\.link/f/(?P<id>[A-Za-z0-9]{16,})']
+
+[features]
+free = "captcha"
+accounts = false

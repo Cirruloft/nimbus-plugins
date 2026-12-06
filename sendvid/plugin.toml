@@ -1,0 +1,17 @@
+# sendvid.com: videos, as a file or as the player's HLS stream.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "sendvid"
+name = "Sendvid"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["sendvid.com"]
+patterns = ['^https?://(?:www\.)?sendvid\.com/(?:embed/)?(?P<id>[A-Za-z0-9]+)/?(?:[?#]|$)']
+
+[features]
+free = "supported"
+accounts = false

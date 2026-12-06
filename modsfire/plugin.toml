@@ -1,0 +1,21 @@
+# modsfire.com: free downloads straight from the file's address; premium accounts.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "modsfire"
+name = "ModsFire"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["modsfire.com"]
+patterns = ['^https?://(?:www\.)?modsfire\.com/(?P<id>[A-Za-z0-9]+)/?(?:[?#]|$)']
+exclude = ['(?i)^https?://(?:www\.)?modsfire\.com/(?:login|logout|register|premium|protected|download|d)/?(?:[?#]|$)']
+
+[features]
+free = "supported"
+accounts = true
+
+[limits]
+free_connections = 1

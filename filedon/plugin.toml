@@ -1,0 +1,17 @@
+# filedon.co: shared files, with or without a password.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "filedon"
+name = "Filedon"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["filedon.co"]
+patterns = ['^https?://(?:www\.)?filedon\.co/(?:view|embed)/(?P<id>[A-Za-z0-9]+)']
+
+[features]
+free = "supported"
+accounts = false

@@ -1,0 +1,17 @@
+# cyberdrop.cr: single files through the site's API. Albums are not handled here.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "cyberdrop"
+name = "Cyberdrop"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["cyberdrop.cr", "cyberdrop.me", "cyberdrop.to", "cyberdrop.cc", "cyberdrop.ch"]
+patterns = ['^https?://(?:www\.)?cyberdrop\.[a-z]+/(?:e|f)/(?P<id>[A-Za-z0-9]+)']
+
+[features]
+free = "supported"
+accounts = false

@@ -1,0 +1,23 @@
+# datoid.cz and pornoid.cz: file info and premium downloads through the API, free downloads
+# through the site. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "datoid"
+name = "Datoid"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["datoid.cz", "datoid.sk", "datoid.com", "pornoid.cz", "pornoid.sk"]
+patterns = [
+  '^https?://(?:www\.)?(?:datoid\.(?:cz|sk|com)|pornoid\.(?:cz|sk))/(?P<id>[A-Za-z0-9]{2,})(?:/(?P<slug>[^/?#]+))?/?(?:[?#]|$)',
+]
+exclude = ['(?i)^https?://[^/]+/(?:detail|prihlaseni|registrace)(?:[/?#]|$)']
+
+[features]
+free = "supported"
+accounts = true
+
+[limits]
+free_connections = 1

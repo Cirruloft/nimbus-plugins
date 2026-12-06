@@ -1,0 +1,20 @@
+# sendspace.com: free downloads; password-protected files; direct links of Pro users.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "sendspace"
+name = "Sendspace"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["sendspace.com"]
+patterns = ['^https?://(?:\w+\.)?sendspace\.com/(?P<kind>file|pro/dl)/(?P<id>[0-9a-zA-Z]+)']
+
+[features]
+free = "captcha"
+accounts = false
+
+[limits]
+free_connections = 1

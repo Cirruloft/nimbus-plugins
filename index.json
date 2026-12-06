@@ -80,6 +80,19 @@
       "script_sha256": "6deea3e7061c51580e07122e4350c323d1a2b1886838b9b4fb21d741450e5b71"
     },
     {
+      "id": "alfafile",
+      "name": "Alfafile",
+      "version": "1.0.0",
+      "api": 10,
+      "author": "Nimbus",
+      "domains": [
+        "alfafile.net"
+      ],
+      "path": "alfafile/",
+      "manifest_sha256": "525be07621142f633607b7a1d8724f01078aca2f330ad1eb5b88347b543db783",
+      "script_sha256": "20b8b2996cf87b73617869d975badd59b1d9cc7124a36a8c123ed2aeab707919"
+    },
+    {
       "id": "alldebrid",
       "name": "AllDebrid",
       "version": "1.0.0",
@@ -581,6 +594,23 @@
       "script_sha256": "cf338fddf76716abfe002f2ba87e0963790971fdca3a660bce269266238f7e7b"
     },
     {
+      "id": "cyberdrop",
+      "name": "Cyberdrop",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "cyberdrop.cr",
+        "cyberdrop.me",
+        "cyberdrop.to",
+        "cyberdrop.cc",
+        "cyberdrop.ch"
+      ],
+      "path": "cyberdrop/",
+      "manifest_sha256": "b6b3ba3d6d7ae83c4767673291b6ebd097931ff5b7ffb7b6a77a3c1583eabd0a",
+      "script_sha256": "ab5f814dc9113ec696914a68ab1c3812986fe36b3cd21a0584a08bc9746e450e"
+    },
+    {
       "id": "cyberfile",
       "name": "CyberFile",
       "version": "1.0.0",
@@ -689,6 +719,23 @@
       "path": "datavaults/",
       "manifest_sha256": "8784fba197dbdf09e19113f25ea7d6805605ce1e1e0510c298cb8f33d7d1e82b",
       "script_sha256": "b5159cf354bfcc786bacc864da884bbda4ccd63b7631b871476606654ce6914e"
+    },
+    {
+      "id": "datoid",
+      "name": "Datoid",
+      "version": "1.0.0",
+      "api": 9,
+      "author": "Nimbus",
+      "domains": [
+        "datoid.cz",
+        "datoid.sk",
+        "datoid.com",
+        "pornoid.cz",
+        "pornoid.sk"
+      ],
+      "path": "datoid/",
+      "manifest_sha256": "19d4734362d1482fee4277d8a824584aef4dbd6675a64090b1ce3cdd564a35f0",
+      "script_sha256": "b4b23911722357567a4d711499043a09539d1e29d3a6edffe8f391508062ffab"
     },
     {
       "id": "ddownload",
@@ -812,6 +859,19 @@
       "path": "dl-file/",
       "manifest_sha256": "dfeb200aae4d9528270a89879cda4fd8958a236070b2c58199b0c515703d6f8b",
       "script_sha256": "2a2f356d1affaad09665e4adeaadf5dae98be96c1a8a412955485267cf6f4504"
+    },
+    {
+      "id": "doodrive",
+      "name": "DooDrive",
+      "version": "1.0.0",
+      "api": 10,
+      "author": "Nimbus",
+      "domains": [
+        "doodrive.com"
+      ],
+      "path": "doodrive/",
+      "manifest_sha256": "f7b69714ae7428bffbca6cd812b8ad98d659d6367a5ab40df30344a42ed78ec1",
+      "script_sha256": "03c85039ebd31caf9e0693cf35c28b550ded6b345e3ace2b424d033d7eb95209"
     },
     {
       "id": "doodstream",
@@ -1136,6 +1196,19 @@
       "script_sha256": "fb01570e91231188f45def819708f958e1e1549684dfea4ed0938df38916c44a"
     },
     {
+      "id": "extmatrix",
+      "name": "ExtMatrix",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "extmatrix.com"
+      ],
+      "path": "extmatrix/",
+      "manifest_sha256": "2e025a502184ca31dce6a259302b236321f4f64a8f601d249de66b3f9f757ec3",
+      "script_sha256": "e3c378cb73a176a77aed3eaccd821d785ed0b9027c21412a28d4ead06e110c09"
+    },
+    {
       "id": "ezvn",
       "name": "Ezvn",
       "version": "1.0.0",
@@ -1365,6 +1438,19 @@
       "path": "filedd/",
       "manifest_sha256": "3ea832d7401d4e06abca921c9a58c32aabdd2b37ca8ae11a08e9389a17434190",
       "script_sha256": "008f3a5766f2307c230ef581e79bf4eb5742d1189ccabcdd8cf181dafc9f2222"
+    },
+    {
+      "id": "filedon",
+      "name": "Filedon",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "filedon.co"
+      ],
+      "path": "filedon/",
+      "manifest_sha256": "0988ec0908e0a4fcb0fa645dc56c9e80a296db0f553fc7db9b0b7c06fd467da2",
+      "script_sha256": "ee4f51a0229178cead687720c596ca483d14a22ec87f21335bfd0bb40a774754"
     },
     {
       "id": "filedot",
@@ -1739,6 +1825,32 @@
       "script_sha256": "96713a7e85cf0d7c98cd678170aaa2bed217630bd94ff6cfed8ef7be24c384fb"
     },
     {
+      "id": "flyfile",
+      "name": "Flyfile",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "flyfile.app"
+      ],
+      "path": "flyfile/",
+      "manifest_sha256": "234cb35982f216a71d9d8b3311d0a8cdafdc627442b2f94a3275de018d38fd0e",
+      "script_sha256": "71cf26745131057bb60a2bae2d60c6101e65d4e2c6603dcc6c1d396c1360bba8"
+    },
+    {
+      "id": "flyfiles",
+      "name": "FlyFiles",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "flyfiles.net"
+      ],
+      "path": "flyfiles/",
+      "manifest_sha256": "9bd833da8ecf798ef08d63e5a3ed618cf0108358017d3ce11eff9939ffac130a",
+      "script_sha256": "a35f144723eaf808ecdfed07c66d1226dc54edf9e0dbf72bec913578aa51e5c6"
+    },
+    {
       "id": "forafile",
       "name": "Forafile",
       "version": "1.0.0",
@@ -1955,6 +2067,19 @@
       "path": "hxfile/",
       "manifest_sha256": "b7b6986ef540b6d805b4763e621a7c2a1452c9d14388639cf2c9f3834876c133",
       "script_sha256": "4f149b29bb3414cfe65d72bc1945a45e07f0be740f2191e72c2d3b9e97f50711"
+    },
+    {
+      "id": "icerbox",
+      "name": "IcerBox",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "icerbox.com"
+      ],
+      "path": "icerbox/",
+      "manifest_sha256": "309cca66778d41f8dd2f03721dfe1ef138b7ecd1ee93cadcb03522980c986a75",
+      "script_sha256": "aeb1fb0ca4ed95100d8c4ce9f40fa3dd82f81887f98e8cffe1e0dc7e01ea42a5"
     },
     {
       "id": "iceyfile",
@@ -2499,6 +2624,19 @@
       "script_sha256": "de2afbf5bde6da30127050e302ed84652104d2a6816f2552f48a8adfc5183cfc"
     },
     {
+      "id": "modsfire",
+      "name": "ModsFire",
+      "version": "1.0.0",
+      "api": 9,
+      "author": "Nimbus",
+      "domains": [
+        "modsfire.com"
+      ],
+      "path": "modsfire/",
+      "manifest_sha256": "c4791ac4bdbb53885d86a6a99dbdd73ac737943c2f825b4401136b080b1acd7d",
+      "script_sha256": "da48606063a520bfada052d4bf9be9572a700b8fee4a6d62fd73a9922b25b9c1"
+    },
+    {
       "id": "moondl",
       "name": "Moondl",
       "version": "1.0.0",
@@ -2510,6 +2648,19 @@
       "path": "moondl/",
       "manifest_sha256": "3a7d14919472b96aea8d23724d162ab35b13bdf66ca0f6c05f2dc2c4427dec2a",
       "script_sha256": "53443ce0d4ade07f1e8844f4de4f7c33ce9cece38c70730e69e9289534373bd3"
+    },
+    {
+      "id": "mountfile",
+      "name": "MountFile",
+      "version": "1.0.0",
+      "api": 9,
+      "author": "Nimbus",
+      "domains": [
+        "mountfile.net"
+      ],
+      "path": "mountfile/",
+      "manifest_sha256": "2697b940fef971039edc49d54d7d8723811c769b297e080e3e94b7dc7b9f12da",
+      "script_sha256": "f248de321b973fdea77dfd92fa5cef2b6971906c5574a7095e9156ca1eedaf93"
     },
     {
       "id": "mp4plus",
@@ -3154,6 +3305,32 @@
       "path": "send-now/",
       "manifest_sha256": "8a23a6eb842067f93596c2ea4fbfb8aebcbf167617de54826800aec73cc704c6",
       "script_sha256": "756eeb25adb86342ba338aa2b55a2a8109fcdade5afa2804d4f88143b70806ff"
+    },
+    {
+      "id": "sendspace",
+      "name": "Sendspace",
+      "version": "1.0.0",
+      "api": 10,
+      "author": "Nimbus",
+      "domains": [
+        "sendspace.com"
+      ],
+      "path": "sendspace/",
+      "manifest_sha256": "60a764ad3c022d05c1e083029a9ff2d288d141b75b85d73b0613d0f548af28ea",
+      "script_sha256": "f6ea854f87adfcd1799403ead6644301222c9ed04bc9bfa81805dbf2613a5be1"
+    },
+    {
+      "id": "sendvid",
+      "name": "Sendvid",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "sendvid.com"
+      ],
+      "path": "sendvid/",
+      "manifest_sha256": "0bf38d669972f79ee64b4db6263034be8e0402d5cffa251530138fb0bc64c798",
+      "script_sha256": "dfed9510f9cfe6d42214ede8272d0b54ec8cbd5beef44cf0306954fe3ec4e858"
     },
     {
       "id": "sgpedia",
@@ -4691,6 +4868,19 @@
       "path": "yetifile/",
       "manifest_sha256": "898e7a2fd0229cfa64c71ca261bce422775e9d123cf3c0aa81ff779c2dfa7982",
       "script_sha256": "28fc00414a8557b3c1efec4c3f849dccbe199784c0d0f62bce82909dbda3cf00"
+    },
+    {
+      "id": "zerofs",
+      "name": "ZeroFS",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "zerofs.link"
+      ],
+      "path": "zerofs/",
+      "manifest_sha256": "590ddb7c059d732f42e7a920972688ca493dff8e295a3599acc1d913fabc3a19",
+      "script_sha256": "965e514429baf8c29d664c86a3e24da2ced46961e82dd09dc07e81f3f8af15d4"
     },
     {
       "id": "zevera",

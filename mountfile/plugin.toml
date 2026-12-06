@@ -1,0 +1,44 @@
+# mountfile.net: slow free downloads with a countdown and a captcha; premium accounts.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "mountfile"
+name = "MountFile"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["mountfile.net"]
+patterns = ['^https?://(?:www\.)?mountfile\.net/(?P<id>[A-Za-z0-9]+)/?(?:[?#]|$)']
+exclude = ['(?i)^https?://(?:www\.)?mountfile\.net/(?:d|account|stat|load|captcha|premium)/?(?:[?#]|$)']
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '(?i)File was deleted by owner or due to a violation of service rules'
+error = "offline"
+
+[[errors]]
+match = '(?i)Unfortunately, it can be downloaded only with premium'
+error = "premium_required"
+
+[[errors]]
+match = '(?i)(?:You should wait|Please wait) (\d+) minutes before downloading next file'
+error = "wait"
+minutes_group = 1
+
+[[errors]]
+match = '(?i)you have reached a download limit for today'
+error = "wait"
+minutes = 60
+
+[[errors]]
+match = '(?i)All slots for the slow download are in use now'
+error = "unavailable"
+minutes = 30
