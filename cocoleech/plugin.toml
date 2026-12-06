@@ -1,0 +1,18 @@
+# Cocoleech (cocoleech.com): a multihoster. A premium account downloads the links of many
+# other hosters through the site's API. Accounts log in with the API key from
+# https://members.cocoleech.com/settings. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "cocoleech"
+name = "Cocoleech"
+version = "1.0.0"
+api = 2
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+multihost = true
+
+[permissions]
+hosts = ["members.cocoleech.com"]

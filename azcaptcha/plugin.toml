@@ -1,0 +1,19 @@
+# AZcaptcha: a captcha-solving service, through the bundled captchatask library. With an account
+# (the API key from https://azcaptcha.com/dashboard), it answers the reCAPTCHA v2 and Turnstile
+# captchas of free downloads before Nimbus asks the user, through the createTask API
+# (https://azcaptcha.com/document). Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "azcaptcha"
+name = "AZcaptcha"
+version = "1.0.0"
+api = 8
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+captchas = ["recaptcha_v2", "turnstile"]
+
+[permissions]
+hosts = ["azcaptcha.com"]

@@ -1,0 +1,19 @@
+# DeathByCaptcha: a captcha-solving service. With an account (user name and password, or the
+# authentication token from https://deathbycaptcha.com as the password), it answers the
+# reCAPTCHA v2 and Turnstile captchas of free downloads before Nimbus asks the user, through
+# the service's HTTP API (https://deathbycaptcha.com/api). Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "deathbycaptcha"
+name = "DeathByCaptcha"
+version = "1.0.0"
+api = 2
+author = "Nimbus"
+
+[features]
+accounts = true
+captchas = ["recaptcha_v2", "turnstile"]
+
+[permissions]
+hosts = ["api.dbcapi.me"]

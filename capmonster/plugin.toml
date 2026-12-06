@@ -1,0 +1,19 @@
+# CapMonster Cloud: a captcha-solving service, through the bundled captchatask library. With an account
+# (the API key from https://dash.capmonster.cloud), it answers the reCAPTCHA v2, hCaptcha and Turnstile
+# captchas of free downloads before Nimbus asks the user, through the createTask API
+# (https://docs.capmonster.cloud). Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "capmonster"
+name = "CapMonster Cloud"
+version = "1.0.0"
+api = 8
+author = "Nimbus"
+
+[features]
+accounts = true
+login = "api_key"
+captchas = ["recaptcha_v2", "hcaptcha", "turnstile"]
+
+[permissions]
+hosts = ["api.capmonster.cloud"]

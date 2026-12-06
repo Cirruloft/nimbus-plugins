@@ -93,13 +93,13 @@
     {
       "id": "anticaptcha",
       "name": "Anti-Captcha",
-      "version": "1.0.1",
-      "api": 2,
+      "version": "1.1.0",
+      "api": 8,
       "author": "Nimbus",
       "domains": [],
       "path": "anticaptcha/",
-      "manifest_sha256": "f3bd2689440579646446293f6413f34a59e00b6725368b2afd214839200d8f2d",
-      "script_sha256": "f7b76b8fda7ba27fd0d774e3dd515818ca30007ae648513a0d8762ca921a751e"
+      "manifest_sha256": "a0c80faf71b1762b6edc0cf2f1f022ff657c6a6135be6d7df97fd3c99090c44f",
+      "script_sha256": "c6f1e3c6da1fd9ea4178050431f89bbd30cafb4e6877b461120487844c8628ee"
     },
     {
       "id": "apkadmin",
@@ -139,6 +139,17 @@
       "path": "asfile/",
       "manifest_sha256": "8f05cf55ce5c8531b790932253ddf01c80885588aad642372413bb355cde1ac2",
       "script_sha256": "078034c84365ba6dfb36de89c8c4df8639bab2e5b81da4e613461785df8db792"
+    },
+    {
+      "id": "azcaptcha",
+      "name": "AZcaptcha",
+      "version": "1.0.0",
+      "api": 8,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "azcaptcha/",
+      "manifest_sha256": "6f29d00eb1e25e3ca2c525902a85b45d9ec57bf81c1aac59539a73d03947ccdc",
+      "script_sha256": "afcdf4d2ceab28a8a5c97dd65abcd0221dccffd14196f95b7b6a0dcfde94af5b"
     },
     {
       "id": "beatexs",
@@ -238,15 +249,37 @@
       "script_sha256": "e59f9fc7e5eb3f16bd147b3248c08ff67476eb1e01837524314342a62d4268d6"
     },
     {
+      "id": "capmonster",
+      "name": "CapMonster Cloud",
+      "version": "1.0.0",
+      "api": 8,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "capmonster/",
+      "manifest_sha256": "0e7651ee046e18def0bd77c7cd30eb10ba72d3169d98af64892a1786ec1294b1",
+      "script_sha256": "595a768afe1e7fa9b1d90181b9ec250892480cab34412a6cae318742460f1d76"
+    },
+    {
       "id": "capsolver",
       "name": "CapSolver",
-      "version": "1.0.1",
-      "api": 2,
+      "version": "1.1.0",
+      "api": 8,
       "author": "Nimbus",
       "domains": [],
       "path": "capsolver/",
-      "manifest_sha256": "e38a9a910ad4794b7c67057c2848e4cf990a2af4d6da9f21258f21b9b09b133a",
-      "script_sha256": "db339ca2ef777e2cd7576557b00aeabc444de9305d348176a1265d368f66db35"
+      "manifest_sha256": "412c8f74f513127f6afe91c6f7bbc14f38f9fc914d4a7d9b626fc4652abbfdf8",
+      "script_sha256": "39a29afadfeed73a0f27d69356d28629b65c44d49f8126a1513c8c2473d9026c"
+    },
+    {
+      "id": "captchasio",
+      "name": "Captchas.io",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "captchasio/",
+      "manifest_sha256": "5afbff8a56f8cbfaa276d5ee903c1ed1ad02a954a0177f7f4557a2ea4a60a6f5",
+      "script_sha256": "e1418f772fa7bb9962b8d8eab6cc5a9ecc7e56b627dd05066d036bb6eff465fc"
     },
     {
       "id": "cdnplus",
@@ -365,6 +398,17 @@
       "path": "cloudhunger/",
       "manifest_sha256": "bd4c8dd44cb2fdcb3ac1a3d7b34a6d18c04e5833ede16b6f5ffdf1e45ab898a3",
       "script_sha256": "548cba1015ede36ca3e5cb6e8fcf079ab67342aab9bbc322c368fed19231ac3c"
+    },
+    {
+      "id": "cocoleech",
+      "name": "Cocoleech",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "cocoleech/",
+      "manifest_sha256": "3714252418ac653f3080d350a61f0d603d41dbc8d1e11ff0251803aeeee58561",
+      "script_sha256": "aef7d8dcca7157ffee9b5f2a45e0805890f58e122afa2a1448b87130d832b0ad"
     },
     {
       "id": "cosmobox",
@@ -490,6 +534,17 @@
       "script_sha256": "70bf50f70a10bb8541053df37b5005d99eaafc413e1efc66254b36a7ce2a28ab"
     },
     {
+      "id": "deathbycaptcha",
+      "name": "DeathByCaptcha",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "deathbycaptcha/",
+      "manifest_sha256": "134b77818c3476942cc79a39d3a7274d10766532b459a4effa70ddd0095bb3e8",
+      "script_sha256": "dffbab97bb8e1a78089df4037ea80fe68fdc5db922c73f186df30b166680eb0c"
+    },
+    {
       "id": "debridlink",
       "name": "Debrid-Link",
       "version": "1.0.0",
@@ -499,6 +554,17 @@
       "path": "debridlink/",
       "manifest_sha256": "583db479c91ee74a51ad71f08227465adede6176d036142160127e1b0f16992f",
       "script_sha256": "dd86aaa65062a2de4244f96785d3f08d4c7760f0bb678a55b2365198f9b66a3c"
+    },
+    {
+      "id": "debridplanet",
+      "name": "DebridPlanet",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "debridplanet/",
+      "manifest_sha256": "34394b0da012190f80244d6dcea5497baace94ec715e7857314b9c582f13df5e",
+      "script_sha256": "ae5c05ac56469b171668379c63e02adafb493821e184d2551e0136aed4e9bbdd"
     },
     {
       "id": "deepbrid",
@@ -711,6 +777,17 @@
       "path": "dropload/",
       "manifest_sha256": "340ccb9226770d57536c1221dc012223242ae560966bb2b1d64a54e38a4f7be9",
       "script_sha256": "e2c1b036c88e81b8f9a9dc0b4a11dcb62223ce94242e4e81a444c87706606f7f"
+    },
+    {
+      "id": "dropx",
+      "name": "DropX",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "dropx/",
+      "manifest_sha256": "7c20c73384bd348ab19b30cf65abec72f026c16baef2b62632448be80691044a",
+      "script_sha256": "ae46274dc8d1eb46487223844ba04632f33b917e1f3978a4462d4eb66978ef0a"
     },
     {
       "id": "dupload",
@@ -1514,6 +1591,17 @@
       "script_sha256": "dfcec72efedb867fb090ba7679b6ca9d50f99b7d3311277d5d39affd73cfd2df"
     },
     {
+      "id": "imagetyperz",
+      "name": "ImageTyperz",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "imagetyperz/",
+      "manifest_sha256": "2fef87b0ae9c327e3a46d79a16a04c28161b7f7b44cfaffc77ec0994b3e320ce",
+      "script_sha256": "68aea7147e395d0dd796bfc3bc5d0ff107b1a7786ca182e14fa755a12109c21c"
+    },
+    {
       "id": "imgbaron",
       "name": "ImgBaron",
       "version": "1.0.0",
@@ -1944,6 +2032,17 @@
       "script_sha256": "c83179bfcc1ae9ea52a6bd3695a9159cd2f3979e4550c96f55950db602ee874c"
     },
     {
+      "id": "mydebrid",
+      "name": "MyDebrid",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "mydebrid/",
+      "manifest_sha256": "bbe9a0844b6f82056acc897cda79e2d68ab3bbe38757623b5e8fb54c66d54536",
+      "script_sha256": "8f9f06937633d34743a71c08ec659e90d3533846a6e252dca57a609a3046de7c"
+    },
+    {
       "id": "myfiles",
       "name": "Myfiles",
       "version": "1.0.0",
@@ -1981,6 +2080,17 @@
       "path": "nelion/",
       "manifest_sha256": "789c1a6d72f10867945e5449cd41bc62da55e4ef35e482faefe3f2d876324203",
       "script_sha256": "1577257678f986d09ac1136dfc51840906be3870feb06999e9cca21ada048fad"
+    },
+    {
+      "id": "ninekw",
+      "name": "9kw.eu",
+      "version": "1.0.0",
+      "api": 2,
+      "author": "Nimbus",
+      "domains": [],
+      "path": "ninekw/",
+      "manifest_sha256": "f4940f9723ae41a4a6bfb6076a37e90ec9ed009531cfdfe5fe1f7f4b9eb43629",
+      "script_sha256": "a9af5d2754c0195f30fa8a4c548e5bbd0591d95b84a14f119b2c761158ea39a5"
     },
     {
       "id": "nitroflare",
@@ -2763,13 +2873,13 @@
     {
       "id": "twocaptcha",
       "name": "2Captcha",
-      "version": "1.0.1",
-      "api": 2,
+      "version": "1.1.0",
+      "api": 8,
       "author": "Nimbus",
       "domains": [],
       "path": "twocaptcha/",
-      "manifest_sha256": "6b26f30d842f839a1ee37541f207e32ba46144e890e43c7e7139f2ae964706ed",
-      "script_sha256": "95365324a90cc3cebe1635a6b0ffa9fe405aa874152e547da8b4bfd8af6ee88e"
+      "manifest_sha256": "36d14ea7bba58f6925dffa0e8599cdb5cf9b993b7fe837c7c2c5f0fd1cd72d35",
+      "script_sha256": "cfb5b18ab9f341eefb88112af1bccce459a38eb07dc67b9f526105c742c8849b"
     },
     {
       "id": "ubiqfile",

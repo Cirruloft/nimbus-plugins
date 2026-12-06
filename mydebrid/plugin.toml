@@ -1,0 +1,17 @@
+# MyDebrid (mydebrid.com): a multihoster. A premium account downloads the links of many other
+# hosters through the site's API. Accounts log in with user name and password. Ships with
+# Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "mydebrid"
+name = "MyDebrid"
+version = "1.0.0"
+api = 2
+author = "Nimbus"
+
+[features]
+accounts = true
+multihost = true
+
+[permissions]
+hosts = ["api.mydebrid.com"]
