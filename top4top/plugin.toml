@@ -1,0 +1,19 @@
+# top4top.io: files behind a "continue" form.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "top4top"
+name = "top4top"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["top4top.io", "top4top.net"]
+patterns = [
+  '(?i)^https?://(?:(?:up|www)\.)?top4top\.(?:io|net)/downloadf-(?P<id>[a-z0-9-]+)\.html',
+]
+
+[features]
+free = "supported"
+accounts = false

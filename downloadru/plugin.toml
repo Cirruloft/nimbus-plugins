@@ -1,0 +1,20 @@
+# download.ru: shared files and folders.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "downloadru"
+name = "Download.ru"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["download.ru"]
+patterns = [
+  '(?i)^https?://(?:www\.)?download\.ru/files/(?P<id>[A-Za-z0-9]{8})(?:\?folder=(?P<parent>[A-Za-z0-9]{8}))?',
+  '(?i)^https?://(?:www\.)?download\.ru/folders/(?P<folder>[A-Za-z0-9]{8})',
+]
+
+[features]
+free = "supported"
+accounts = false

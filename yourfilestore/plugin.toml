@@ -1,0 +1,22 @@
+# yourfilestore.com
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "yourfilestore"
+name = "YourFileStore"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["yourfilestore.com"]
+patterns = [
+  '(?i)^https?://(?:www\.)?yourfilestore\.com/download/(?P<id>\d+)/(?P<name>[^/#?]+)\.html',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[limits]
+free_connections = 1

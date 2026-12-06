@@ -1,0 +1,19 @@
+# dropmefiles.com.ua (dropmefiles.net, dropmefiles.top)
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "dropmefilesua"
+name = "DropMeFiles.com.ua"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["dropmefiles.com.ua", "dropmefiles.net", "dropmefiles.top"]
+patterns = [
+  '(?i)^https?://(?:www\.)?(?P<host>dropmefiles\.(?:com\.ua|net|top))/(?:[a-z]{2}//?)?(?P<id>[A-Za-z0-9]{3,})/?(?:[?#]|$)',
+]
+
+[features]
+free = "supported"
+accounts = false

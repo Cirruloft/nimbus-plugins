@@ -1,0 +1,23 @@
+# simfileshare.net: files and folders.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "simfileshare"
+name = "SimFileShare"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["simfileshare.net", "simfil.es"]
+patterns = [
+  '(?i)^https?://(?:www\.)?(?:simfileshare\.net|simfil\.es)/folder/(?P<folder>\d+)/?(?:[?#]|$)',
+  '(?i)^https?://(?:www\.)?(?:simfileshare\.net|simfil\.es)/(?:download/)?(?P<id>\d+)/?(?:[?#]|$)',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[limits]
+free_connections = 1

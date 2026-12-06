@@ -1,0 +1,20 @@
+# filester.me: files and folders, with a password where the owner set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "filester"
+name = "Filester"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["filester.me", "filester.si", "filester.sh", "filester.gg"]
+patterns = [
+  '(?i)^https?://(?:www\.)?(?P<host>filester\.(?:me|si|sh|gg))/d/(?P<id>[a-zA-Z0-9]{2,})',
+  '(?i)^https?://(?:www\.)?(?P<host>filester\.(?:me|si|sh|gg))/f/(?P<folder>[a-f0-9]{16})',
+]
+
+[features]
+free = "supported"
+accounts = false

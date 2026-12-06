@@ -1,0 +1,19 @@
+# f2h.io (File2Host)
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "file2host"
+name = "File2Host"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["f2h.io", "f2h.co.il"]
+patterns = [
+  '(?i)^https?://(?:www\.)?f2h\.(?:io|co\.il)/(?P<id>(?:he/)?[a-z0-9]+)/?(?:[?#]|$)',
+]
+
+[features]
+free = "supported"
+accounts = false

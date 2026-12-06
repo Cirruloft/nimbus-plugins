@@ -1,0 +1,19 @@
+# docdroid.net: documents as their original file.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "docdroid"
+name = "DocDroid"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["docdroid.net", "docdro.id"]
+patterns = [
+  '(?i)^https?://(?:www\.)?(?:docdroid\.net|docdro\.id)/(?P<id>[A-Za-z0-9-]+)(?:/[^/?#]+)?',
+]
+
+[features]
+free = "supported"
+accounts = false

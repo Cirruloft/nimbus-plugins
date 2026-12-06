@@ -1,0 +1,21 @@
+# sfile.mobi
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "sfile"
+name = "Sfile.mobi"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["sfile.mobi"]
+patterns = [
+  '(?i)^https?://(?:www\.)?sfile\.mobi/(?P<id>[A-Za-z0-9]+)/?(?:[?#]|$)',
+]
+# The site's lists of uploads.
+exclude = ['(?i)^https?://(?:www\.)?sfile\.mobi/loads']
+
+[features]
+free = "supported"
+accounts = false

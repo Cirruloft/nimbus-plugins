@@ -156,6 +156,22 @@
       "script_sha256": "f57c4a6e48caa20606983217e4321805526d7c988225f5ba2f0521df62e9e0c4"
     },
     {
+      "id": "anonymfile",
+      "name": "AnonymFile",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "anonfilesnew.com",
+        "filefa.st",
+        "anonymfile.com",
+        "anonfiles.me"
+      ],
+      "path": "anonymfile/",
+      "manifest_sha256": "8bc7be9bcc8042f7bdb99461922c850f401ef0217eba30ff3b4de04aad60f67b",
+      "script_sha256": "fb3859a3d9e5d8e7a619361813e66e578463e0a75a60919507b5a7425c89a39d"
+    },
+    {
       "id": "anonzip",
       "name": "AnonZip",
       "version": "1.0.0",
@@ -890,6 +906,20 @@
       "script_sha256": "c5a8e3e308d90798548b5bd9936b6047c2b6b52a3de042b52c70f36b38c8a885"
     },
     {
+      "id": "docdroid",
+      "name": "DocDroid",
+      "version": "1.0.0",
+      "api": 11,
+      "author": "Nimbus",
+      "domains": [
+        "docdroid.net",
+        "docdro.id"
+      ],
+      "path": "docdroid/",
+      "manifest_sha256": "2ccfb0a31cc040d1ea5e515c8a231246cc81efb74176f7f0410f8c67b6f57cac",
+      "script_sha256": "cd91740b836562b80f029a9baa069fcfc248b3c3b2a8f443d09f3bb4e36ee51c"
+    },
+    {
       "id": "doodrive",
       "name": "DooDrive",
       "version": "1.0.0",
@@ -1020,6 +1050,19 @@
       "script_sha256": "08baa6ef844b7f7b776eb776fc7c0bd2a77b5ff3dde32f3341dc4d9b0a5a3c54"
     },
     {
+      "id": "downloadru",
+      "name": "Download.ru",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "download.ru"
+      ],
+      "path": "downloadru/",
+      "manifest_sha256": "e301cb7873ae04db0e21166f098d2901e289401d8876c4229eea22a789755bfb",
+      "script_sha256": "adc7b9d6b18cd0901a07a4828e9cbbb9451181b5032f8ea62c6f602a5e9f784f"
+    },
+    {
       "id": "downloadwella",
       "name": "Downloadwella",
       "version": "1.0.0",
@@ -1102,6 +1145,21 @@
       "path": "dropmefiles/",
       "manifest_sha256": "b383880c2b7d74c0b6cf070f9292ccb046f1fc0f5fb60e65bb2e3674d6314ea1",
       "script_sha256": "f1873c3dc9b6196d19511fb341d8d49e1ddebb515cc9173085abd622ecdd7aad"
+    },
+    {
+      "id": "dropmefilesua",
+      "name": "DropMeFiles.com.ua",
+      "version": "1.0.0",
+      "api": 10,
+      "author": "Nimbus",
+      "domains": [
+        "dropmefiles.com.ua",
+        "dropmefiles.net",
+        "dropmefiles.top"
+      ],
+      "path": "dropmefilesua/",
+      "manifest_sha256": "e8a7165588854f6a62ef99b2d155ea7efec204ed75f0428cb3718d4893bcfec8",
+      "script_sha256": "10c8be23f83f70927bac2ebb318e30884dbc85e1e57ee669fa6f6edcc6950d79"
     },
     {
       "id": "dropx",
@@ -1457,6 +1515,20 @@
       "script_sha256": "3455056c342196a2567e6aff3e0879e2219792eb7a497f261aeeadde46ea6298"
     },
     {
+      "id": "file2host",
+      "name": "File2Host",
+      "version": "1.0.0",
+      "api": 10,
+      "author": "Nimbus",
+      "domains": [
+        "f2h.io",
+        "f2h.co.il"
+      ],
+      "path": "file2host/",
+      "manifest_sha256": "2c0cd51b9e2b31452431599f64c10fba26afdd0ef5d12804928ba39ac0ed0f45",
+      "script_sha256": "e0ef2413fe9b7bab3154892fc84301edf60fe1d6c6b39403c49686c4d27aa22b"
+    },
+    {
       "id": "fileaxa",
       "name": "Fileaxa",
       "version": "1.0.0",
@@ -1762,6 +1834,22 @@
       "path": "filestank/",
       "manifest_sha256": "a26600c16d4562a274d1ffb95176572e434b65da7563ec75bc036c2e06d2f882",
       "script_sha256": "46c20d90a641661bd357e8417585302eb84f242f04f2523c729a47d3d97bc02b"
+    },
+    {
+      "id": "filester",
+      "name": "Filester",
+      "version": "1.0.0",
+      "api": 10,
+      "author": "Nimbus",
+      "domains": [
+        "filester.me",
+        "filester.si",
+        "filester.sh",
+        "filester.gg"
+      ],
+      "path": "filester/",
+      "manifest_sha256": "c44f4764dca68a7cdfedd502f0aea9c7e90f6bb830499ea9fc8812ab7ed468fb",
+      "script_sha256": "f1e69271e9ee5699e0c217b05bbfe41ae94562c303ca501f712a4c159eabd2a2"
     },
     {
       "id": "filestore",
@@ -3618,6 +3706,19 @@
       "script_sha256": "dfed9510f9cfe6d42214ede8272d0b54ec8cbd5beef44cf0306954fe3ec4e858"
     },
     {
+      "id": "sfile",
+      "name": "Sfile.mobi",
+      "version": "1.0.0",
+      "api": 9,
+      "author": "Nimbus",
+      "domains": [
+        "sfile.mobi"
+      ],
+      "path": "sfile/",
+      "manifest_sha256": "17db97c38776ed3a59d912511a837a9fd566ccd38c3a2c72bd55a986fcd741da",
+      "script_sha256": "5f273c1b03a115405dfeb1e7ecb2ee7f9eee95a2c51bce743e9fd228e0c27a2f"
+    },
+    {
       "id": "sgpedia",
       "name": "SGPedia Drive",
       "version": "1.0.0",
@@ -3656,6 +3757,20 @@
       "path": "silkfile/",
       "manifest_sha256": "ef6e975e6308f140e05015bb1cc61f13e5f297281957146ca2a23ab4ae6d44ed",
       "script_sha256": "a01aaa883c3b1b0e8bb64102a21476bd5ff81a0e4b92f4bad883547e5239f275"
+    },
+    {
+      "id": "simfileshare",
+      "name": "SimFileShare",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "simfileshare.net",
+        "simfil.es"
+      ],
+      "path": "simfileshare/",
+      "manifest_sha256": "d56b559ba3fde863ffe6161d76c3aa2924c37e0587f219c4971b036cffd85d6d",
+      "script_sha256": "d64ef040965dfd026a0a0922f2a6b3e1979d9a3dbf3aa5439c72572b296ebc65"
     },
     {
       "id": "sourceforge",
@@ -3988,6 +4103,20 @@
       "path": "theuser/",
       "manifest_sha256": "c6df72dd01fca4bc50e0cecb41f82332336f3a602919aa9ad485ee669ebbc3ea",
       "script_sha256": "3bc536b420f0343dd4e3e251ce6e4e47d17767e0dcfefd4796c2fb0ad3fc2fcb"
+    },
+    {
+      "id": "top4top",
+      "name": "top4top",
+      "version": "1.0.0",
+      "api": 10,
+      "author": "Nimbus",
+      "domains": [
+        "top4top.io",
+        "top4top.net"
+      ],
+      "path": "top4top/",
+      "manifest_sha256": "c6cf738c9835a0edaa5751abcc3be0eeda9469ff6add95dc591bbc30d40c3ff3",
+      "script_sha256": "5d68302b4070f7d5f259a17c19814ef9eec652e10bcae58f010663f729bc0cce"
     },
     {
       "id": "toplik",
@@ -5310,6 +5439,19 @@
       "path": "yetifile/",
       "manifest_sha256": "898e7a2fd0229cfa64c71ca261bce422775e9d123cf3c0aa81ff779c2dfa7982",
       "script_sha256": "28fc00414a8557b3c1efec4c3f849dccbe199784c0d0f62bce82909dbda3cf00"
+    },
+    {
+      "id": "yourfilestore",
+      "name": "YourFileStore",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "yourfilestore.com"
+      ],
+      "path": "yourfilestore/",
+      "manifest_sha256": "f84c7b8d3a8dc1a5a4d9469898e39e7b0dfba37bab5b121685d62ca37c3d5d6c",
+      "script_sha256": "434d97e9e8ab38ccf4a3e96d0d45d15d5a3a3949fb39f9a9fb59ca60c89608d5"
     },
     {
       "id": "zerofs",
