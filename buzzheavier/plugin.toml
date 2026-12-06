@@ -3,14 +3,14 @@
 [plugin]
 id = "buzzheavier"
 name = "Buzzheavier"
-version = "1.0.0"
+version = "1.0.1"
 api = 1
 author = "Nimbus"
 
 [links]
-domains = ["buzzheavier.com", "bzzhr.co", "fuckingfast.net", "fuckingfast.co"]
+domains = ["buzzheavier.com", "bzzhr.co", "fuckingfast.net"]
 patterns = [
-  '^https?://(?:www\.)?(?:buzzheavier\.com|bzzhr\.co|fuckingfast\.net|fuckingfast\.co)/(?P<id>[a-z0-9]{8,16})/?(?:$|[?#])',
+  '^https?://(?:www\.)?(?:buzzheavier\.com|bzzhr\.co|fuckingfast\.net)/(?P<id>[a-z0-9]{8,16})/?(?:$|[?#])',
 ]
 
 [features]

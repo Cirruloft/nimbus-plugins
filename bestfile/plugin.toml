@@ -1,0 +1,17 @@
+# bestfile.io, zippyshare.day: free downloads; the site creates the link on request.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "bestfile"
+name = "BestFile"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["bestfile.io", "zippyshare.day"]
+patterns = ['^https?://(?:www\.)?(?:bestfile\.io|zippyshare\.day)/(?:[a-z]{2}/)?(?P<id>[A-Za-z0-9]+)/file']
+
+[features]
+free = "supported"
+accounts = false

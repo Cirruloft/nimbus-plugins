@@ -1,0 +1,17 @@
+# easyupload.us: free downloads; the site creates the link on request.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "easyupload"
+name = "EasyUpload"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["easyupload.us"]
+patterns = ['^https?://(?:www\.)?easyupload\.us/(?P<id>[A-Za-z0-9]{10,})/(?:file|preview)']
+
+[features]
+free = "supported"
+accounts = false

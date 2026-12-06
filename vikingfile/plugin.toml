@@ -1,0 +1,17 @@
+# vikingfile.com: free downloads after a Cloudflare Turnstile check.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "vikingfile"
+name = "Vikingfile"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["vikingfile.com", "vikingf1le.us.to", "vik1ngfile.site"]
+patterns = ['^https?://(?:www\.)?[^/]+/f/(?P<id>[A-Za-z0-9]{10})(?:[^A-Za-z0-9]|$)']
+
+[features]
+free = "captcha"
+accounts = false

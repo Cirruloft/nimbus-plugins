@@ -1,0 +1,26 @@
+# streamtape.com and its other domains: videos, the link is put together from the page.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "streamtape"
+name = "Streamtape"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = [
+  "streamtape.com", "streamtape.cc", "streamtape.net", "streamtape.to", "tapecontent.net",
+  "strtape.tech", "strcloud.in", "strcloud.club", "strcloud.link", "shavetape.cash",
+  "streamta.pe", "strtpe.link", "streamadblocker.xyz", "strtape.cloud",
+  "tapeadvertisement.com", "streamta.site", "streamtape.xyz", "watchadsontape.com",
+]
+patterns = ['^https?://(?:www\.)?[^/]+/(?:v|e)/(?P<id>[A-Za-z0-9_-]+)']
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)>\s*Video not found'
+error = "offline"

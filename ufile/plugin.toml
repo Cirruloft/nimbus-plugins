@@ -1,0 +1,28 @@
+# ufile.io: free downloads after a reCAPTCHA.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "ufile"
+name = "Ufile"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["ufile.io", "uploadfiles.io"]
+patterns = ['^https?://(?:\w+\.)?(?:ufile|uploadfiles)\.io/(?P<id>[A-Za-z0-9]{2,})/?(?:[?#].*)?$']
+# Pages of the site that are not files.
+exclude = [
+  '^https?://[^/]+/(?:login|register|pricing|premium|upload|dashboard|contact|terms|privacy|faq|about|blog|api|dmca|tools)/?(?:[?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = false
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '(?i)>\s*File no longer available|>\s*That file has now been permanently removed'
+error = "offline"

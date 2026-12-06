@@ -1,0 +1,17 @@
+# uploadhaven.com: free downloads after the page's countdown.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "uploadhaven"
+name = "UploadHaven"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["uploadhaven.com"]
+patterns = ['^https?://(?:www\.)?uploadhaven\.com/download/(?P<id>[a-f0-9]{32})']
+
+[features]
+free = "supported"
+accounts = false

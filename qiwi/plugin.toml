@@ -1,0 +1,17 @@
+# qiwi.gg: free downloads; the file's address is built from its id and its name.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "qiwi"
+name = "Qiwi"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["qiwi.gg", "spyderrock.com"]
+patterns = ['^https?://(?:www\.)?(?:qiwi\.gg|spyderrock\.com)/file/(?P<id>[\w-]+)']
+
+[features]
+free = "supported"
+accounts = false

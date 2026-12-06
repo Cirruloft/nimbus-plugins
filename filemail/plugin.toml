@@ -1,0 +1,20 @@
+# filemail.com: transfers through the site's API; several files come as one zip archive.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "filemail"
+name = "Filemail"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["filemail.com", "fil.email"]
+patterns = [
+  '^https?://(?:www\.)?filemail\.com/d/(?P<id>[A-Za-z0-9]+)',
+  '^https?://(?:www\.)?fil\.email/(?P<short>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "supported"
+accounts = false

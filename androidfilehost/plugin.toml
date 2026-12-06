@@ -1,0 +1,21 @@
+# androidfilehost.com: free downloads from one of the file's mirrors.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "androidfilehost"
+name = "AndroidFileHost"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["androidfilehost.com"]
+patterns = ['^https?://(?:www\.)?androidfilehost\.com/\?(?:[^#]*&)?fid=(?P<id>\d+)']
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)>\s*file not found|404 not found'
+error = "offline"

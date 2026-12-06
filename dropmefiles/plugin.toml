@@ -1,0 +1,23 @@
+# dropmefiles.com: free downloads; shares with a password ask for it.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "dropmefiles"
+name = "DropMeFiles"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["dropmefiles.com"]
+patterns = ['^https?://(?:www\.)?dropmefiles\.com/(?P<id>[A-Za-z0-9]{3,})/?(?:[?#].*)?$']
+# Pages of the site that are not shares.
+exclude = ['^https?://[^/]+/(?:about|terms|privacy|faq|contact|business|login|register)/?(?:[?#]|$)']
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)due to ending of the share period|due to exceeding the limit|class="fileCount">0</div>|>\s*Files were<br />deleted<'
+error = "offline"

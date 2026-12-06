@@ -1,0 +1,17 @@
+# bigshare.io: videos, the address of the file is in the player's settings.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "bigshare"
+name = "BigShare"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["bigshare.io"]
+patterns = ['^https?://(?:www\.)?bigshare\.io/watch/(?P<id>\d+)']
+
+[features]
+free = "supported"
+accounts = false

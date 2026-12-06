@@ -1,0 +1,17 @@
+# fuckingfast.co: free downloads; the site asks for a Turnstile check at times.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "fuckingfast"
+name = "FuckingFast"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["fuckingfast.co"]
+patterns = ['^https?://(?:www\.)?fuckingfast\.co/(?P<id>[a-z0-9]{12})(?:#.*)?$']
+
+[features]
+free = "captcha"
+accounts = false

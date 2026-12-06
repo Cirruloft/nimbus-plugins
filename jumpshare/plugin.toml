@@ -1,0 +1,21 @@
+# jumpshare.com: shared files, the link is in the share's page.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "jumpshare"
+name = "Jumpshare"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["jumpshare.com"]
+patterns = ['^https?://(?:www\.)?jumpshare\.com/(?:share|s|v)/(?P<id>[A-Za-z0-9]+)']
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)>\s*File Not Found\s*</h1>'
+error = "offline"

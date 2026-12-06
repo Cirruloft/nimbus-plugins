@@ -1,0 +1,26 @@
+# filebin.net: a bin (a set of files) as one zip archive.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "filebin"
+name = "Filebin"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["filebin.net"]
+patterns = ['^https?://(?:www\.)?filebin\.net/(?:qr/)?(?P<id>[a-z0-9]{12,})/?(?:[?#].*)?$']
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)>\s*This bin is empty'
+error = "offline"
+
+[[errors]]
+match = 'Sorry, Filebin is currently down'
+error = "unavailable"
+minutes = 30

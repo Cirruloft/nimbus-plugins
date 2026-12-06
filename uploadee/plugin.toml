@@ -1,0 +1,21 @@
+# upload.ee: direct downloads, the link is on the file page.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "uploadee"
+name = "Upload.ee"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["upload.ee"]
+patterns = ['^https?://(?:www\.)?upload\.ee/files/(?P<id>\d+)/(?P<name>[^/]+)\.html']
+
+[features]
+free = "supported"
+accounts = false
+
+[[errors]]
+match = '(?i)>\s*There is no such file\.\s+<|<title>UPLOAD\.EE - File does not exist</title>|File was deleted by user|File was deleted automatically because of long time after last downloads|does not exist on disk'
+error = "offline"

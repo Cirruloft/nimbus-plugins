@@ -1,0 +1,17 @@
+# loadme.cc: free downloads of the files the uploader gives away.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "loadme"
+name = "LoadMe"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["loadme.cc"]
+patterns = ['^https?://(?:www\.)?loadme\.cc/file/(?P<id>[a-f0-9]{20})']
+
+[features]
+free = "supported"
+accounts = false

@@ -1,0 +1,17 @@
+# rootz.so: free downloads through the site's file API.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "rootz"
+name = "Rootz"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["rootz.so"]
+patterns = ['^https?://(?:www\.)?rootz\.so/d/(?P<id>[A-Za-z0-9]+)']
+
+[features]
+free = "supported"
+accounts = false
