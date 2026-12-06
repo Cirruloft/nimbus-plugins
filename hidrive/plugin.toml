@@ -1,0 +1,24 @@
+# HiDrive (my.hidrive.com, hidrive.strato.com): shared files and folders.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "hidrive"
+name = "HiDrive"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["hidrive.com", "hidrive.strato.com"]
+patterns = [
+  '(?i)^https?://my\.hidrive\.com/lnk/(?P<id>[A-Za-z0-9]+)',
+  '(?i)^https?://(?:www\.)?hidrive\.strato\.com/wget/(?P<id>[A-Za-z0-9]+)',
+  '(?i)^https?://(?:my\.hidrive\.com|(?:www\.)?hidrive\.strato\.com)/share/(?P<share>[^/?#]+)(?P<tail>/[^?#]+)?(?:\?(?:file=(?P<file>[^&#]+)|dir=(?P<dir>[^&#]+)))?(?:#\$(?P<path>[^#]*))?',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[limits]
+free_connections = 1

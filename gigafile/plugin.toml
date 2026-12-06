@@ -1,0 +1,20 @@
+# gigafile.nu: uploads of one or more files, and the xgf.nu short links to them.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "gigafile"
+name = "GigaFile"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["gigafile.nu", "xgf.nu"]
+patterns = [
+  '(?i)^https?://(?P<host>\d+\.gigafile\.nu)/(?P<id>\d+-[a-z0-9]+)(?:\?file=(?P<file>[A-Za-z0-9_-]+))?',
+  '(?i)^https?://(?:www\.)?xgf\.nu/(?P<short>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "supported"
+accounts = false

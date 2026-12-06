@@ -1,0 +1,23 @@
+# fromsmash.com (Smash): transfers of one or more files, with a password where the sender set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "fromsmash"
+name = "Smash"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["fromsmash.com"]
+patterns = [
+  '(?i)^https?://(?:[\w-]+\.)?fromsmash\.com/(?P<id>[^/?#]+)(?:\?file=(?P<file>[A-Za-z0-9_-]+))?',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[permissions]
+# The site's API lives under another domain, one host per region.
+hosts = ["*.fromsmash.co"]

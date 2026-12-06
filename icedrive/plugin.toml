@@ -1,0 +1,20 @@
+# icedrive.net: shared files and folders.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "icedrive"
+name = "Icedrive"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["icedrive.net"]
+patterns = [
+  '(?i)^https?://(?:www\.)?icedrive\.net/file/(?P<file>[A-Za-z0-9_-]+)',
+  '(?i)^https?://(?:www\.)?icedrive\.net/(?P<kind>0|s)/(?P<share>[A-Za-z0-9]+)(?:\?dir=(?P<dir>[A-Za-z0-9_-]+))?',
+]
+
+[features]
+free = "supported"
+accounts = false

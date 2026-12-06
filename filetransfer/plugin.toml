@@ -1,0 +1,19 @@
+# filetransfer.io: data packages of one or more files.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "filetransfer"
+name = "FileTransfer.io"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["filetransfer.io"]
+patterns = [
+  '(?i)^https?://(?:www\.)?filetransfer\.io/data-package/(?P<id>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "supported"
+accounts = false

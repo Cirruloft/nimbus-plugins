@@ -1370,6 +1370,19 @@
       "script_sha256": "32915694627aff804224db7fa9f2fd0a1fdcd22d8a29a7fb7763d0111ef1d6bc"
     },
     {
+      "id": "fexnet",
+      "name": "FEX.NET",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "fex.net"
+      ],
+      "path": "fexnet/",
+      "manifest_sha256": "c33b52cfb0668bfb6b74cdc46edec60e6976d76ad173bb33263179812cdfe731",
+      "script_sha256": "735c4890dd8c22e0ff3c3ddad9d41dd4e83e0653f87e5b0f8676bd9c7aa7fb84"
+    },
+    {
       "id": "fhscript",
       "name": "FHScript",
       "version": "1.0.0",
@@ -1684,6 +1697,19 @@
       "script_sha256": "30e3d1a62e11e1c6e9f3b7cc18e484a7d5cdae2650c0e1cf633ecab9a5dbb1a4"
     },
     {
+      "id": "filesfm",
+      "name": "Files.fm",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "files.fm"
+      ],
+      "path": "filesfm/",
+      "manifest_sha256": "f84c0bce78b30e9ef62e62edcb5ad5893dfedbd151185a8f0e0a3c20030a5c58",
+      "script_sha256": "dbdba90cdb9f04aeb41eba5145279c93fd74d513470c7fa704c1a11c4c288b13"
+    },
+    {
       "id": "filesmonster",
       "name": "FilesMonster",
       "version": "1.0.0",
@@ -1749,6 +1775,19 @@
       "path": "filestore/",
       "manifest_sha256": "cd5c1a477f00399ff219a8c0566d13e95c8e5aa580b2a1333e50499ab9372436",
       "script_sha256": "4e32751320b1797c5902765f5368964c642fdeac4c7a01865928aeb6505d5316"
+    },
+    {
+      "id": "filetransfer",
+      "name": "FileTransfer.io",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "filetransfer.io"
+      ],
+      "path": "filetransfer/",
+      "manifest_sha256": "9e8baf2b2df88f91502a540eb81b66be8569fd7a7fdaed3b3f587582d5c712f1",
+      "script_sha256": "6d06862d3f8080add736ab7f501ecb227c8c6f6da39b09c571854b89c9a55a8b"
     },
     {
       "id": "fileupload",
@@ -1951,6 +1990,19 @@
       "script_sha256": "aba36218717ad6145f4cd818125818226073d742151a68fcc4b403c9d2058a19"
     },
     {
+      "id": "fromsmash",
+      "name": "Smash",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "fromsmash.com"
+      ],
+      "path": "fromsmash/",
+      "manifest_sha256": "a7c35c9f8b2f733867c00e620ccf50c10f4c50537843a261455f81357fa153ae",
+      "script_sha256": "8d95236dfa26b0984fb30794a7ce8fb1600029ccc333767912f556ed22f1348c"
+    },
+    {
       "id": "fsvid",
       "name": "Fsvid",
       "version": "1.0.0",
@@ -2014,6 +2066,20 @@
       "path": "gigabaza/",
       "manifest_sha256": "df8a2967cae703ff43e0506dabc949e30c5a1f9b844d1e1b90a16d2c9883685e",
       "script_sha256": "bdc3eadb345802f8fa7c31a57e4819d88b0cc91266b054da16a3c89550661bd9"
+    },
+    {
+      "id": "gigafile",
+      "name": "GigaFile",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "gigafile.nu",
+        "xgf.nu"
+      ],
+      "path": "gigafile/",
+      "manifest_sha256": "486fc03b4100a6a0599afcf349d33afccc24b8ef8bad40f57e3319fc42a5679a",
+      "script_sha256": "06ee5e133d5b6811306f266922ecf0473a5b51b149fa00e884ab6afa3801fe31"
     },
     {
       "id": "girlshare",
@@ -2128,6 +2194,34 @@
       "script_sha256": "3b62545ef8304888d71423b810a4486b5ce99b66bcbdf5cd97edccc97e0e3809"
     },
     {
+      "id": "hidrive",
+      "name": "HiDrive",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "hidrive.com",
+        "hidrive.strato.com"
+      ],
+      "path": "hidrive/",
+      "manifest_sha256": "0c9c0ecbf4b825eefe760e66598dd41ca8bc98c4780d1acce9cffff9dbabaa71",
+      "script_sha256": "f555e527faea9c2e016146f54f0d5aa718b7ef0ab0724f33b66ff49ea6ed9b7b"
+    },
+    {
+      "id": "hightail",
+      "name": "Hightail",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "hightail.com",
+        "yousendit.com"
+      ],
+      "path": "hightail/",
+      "manifest_sha256": "71c1c3a1a9bb4c6a4aea508d646c38582cd3ea386de4293b3ecd125d2d8f47cd",
+      "script_sha256": "d034b7328c5feef527785be0b4ecf54b4b1738e2d19aa27af829aa425e6784ef"
+    },
+    {
       "id": "highway",
       "name": "High-Way",
       "version": "1.0.0",
@@ -2189,6 +2283,19 @@
       "path": "hxfile/",
       "manifest_sha256": "b7b6986ef540b6d805b4763e621a7c2a1452c9d14388639cf2c9f3834876c133",
       "script_sha256": "4f149b29bb3414cfe65d72bc1945a45e07f0be740f2191e72c2d3b9e97f50711"
+    },
+    {
+      "id": "icedrive",
+      "name": "Icedrive",
+      "version": "1.0.0",
+      "api": 1,
+      "author": "Nimbus",
+      "domains": [
+        "icedrive.net"
+      ],
+      "path": "icedrive/",
+      "manifest_sha256": "743681561d7ebe794d4e59cea16446f05e6a609034140c3cc41f88cd8b9b771a",
+      "script_sha256": "0744cc71f3d63f3459fe0d92ea23bf414c51d23007551b3c8fb8f07c63c2a85a"
     },
     {
       "id": "icerbox",

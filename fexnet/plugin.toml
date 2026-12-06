@@ -1,0 +1,22 @@
+# fex.net: shared folders, with a password where the owner set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "fexnet"
+name = "FEX.NET"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["fex.net"]
+patterns = [
+  '(?i)^https?://(?:www\.)?fex\.net/(?:[a-z]{2}/)?s/(?P<share>[a-z0-9]{3,})(?:\?dir=(?P<dir>\d+))?(?:[?&]file=(?P<file>\d+))?(?:#(?P<sub>\d+))?',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[limits]
+free_connections = 1
