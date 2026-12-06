@@ -1,0 +1,8 @@
+-- fastbit.cc: the shared XFileSharing library with the site's default templates.
+
+local site = library("xfilesharing").site({
+	base = "https://fastbit.cc",
+	name = "Fastbit",
+})
+
+check, resolve, login = site.check, site.resolve, site.login

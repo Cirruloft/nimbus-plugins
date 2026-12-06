@@ -1,0 +1,27 @@
+# filedot.sc (also filedot.st, filedot.to, filedot.top, filedot.xyz): an XFileSharing site. Free
+# downloads with the site's countdown and captcha, premium downloads with an account. The steps are
+# in the bundled xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "filedot"
+name = "Filedot"
+version = "1.0.0"
+api = 4
+author = "Nimbus"
+
+[links]
+domains = ["filedot.sc", "filedot.st", "filedot.to", "filedot.top", "filedot.xyz"]
+patterns = [
+  '^https?://(?:www\.)?(?:filedot\.sc|filedot\.st|filedot\.to|filedot\.top|filedot\.xyz)/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = 'file which is available for direct purchases only'
+error = "premium_required"

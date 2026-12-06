@@ -1,0 +1,24 @@
+# file-upload.org (also file-up.org, file-up.io, file-up.cc, file-up.com, file-upload.io,
+# file-upload.cc, file-upload.com, file-upload.download): an XFileSharing site. Free downloads with
+# the site's countdown and captcha, premium downloads with an account. The steps are in the bundled
+# xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "file-upload"
+name = "File-Upload"
+version = "1.0.0"
+api = 4
+author = "Nimbus"
+
+[links]
+domains = ["file-upload.org", "file-up.org", "file-up.io", "file-up.cc", "file-up.com", "file-upload.io", "file-upload.cc", "file-upload.com", "file-upload.download"]
+patterns = [
+  '^https?://(?:www\.)?(?:file-upload\.org|file-up\.org|file-up\.io|file-up\.cc|file-up\.com|file-upload\.io|file-upload\.cc|file-upload\.com|file-upload\.download)/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1

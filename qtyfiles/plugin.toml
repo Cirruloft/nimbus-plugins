@@ -1,0 +1,27 @@
+# qtyfiles.com: an XFileSharing site. Free downloads with the site's countdown and captcha, premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "qtyfiles"
+name = "QtyFiles"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["qtyfiles.com"]
+patterns = [
+  '^https?://(?:www\.)?qtyfiles\.com/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = 'class="err">\s*<input type="submit" name="method_premium"'
+error = "premium_required"

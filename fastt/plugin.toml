@@ -1,0 +1,23 @@
+# fastt.gg: an XFileSharing site. Free downloads with the site's countdown and captcha, premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "fastt"
+name = "Fastt"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["fastt.gg"]
+patterns = [
+  '^https?://(?:www\.)?fastt\.gg/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1

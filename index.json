@@ -28,6 +28,19 @@
       "script_sha256": "e62cb7f84b05eb03baa10ae2b2d0f54573fa42ae4277aabd8d746b6869f66a17"
     },
     {
+      "id": "anonfile",
+      "name": "Anonfile",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "anonfile.de"
+      ],
+      "path": "anonfile/",
+      "manifest_sha256": "2ad6c81913b23be93f4dabbadd8d772f34b6af87d008fe0b59f599fbc02864f9",
+      "script_sha256": "f57c4a6e48caa20606983217e4321805526d7c988225f5ba2f0521df62e9e0c4"
+    },
+    {
       "id": "anticaptcha",
       "name": "Anti-Captcha",
       "version": "1.0.1",
@@ -76,6 +89,19 @@
       "path": "asfile/",
       "manifest_sha256": "8f05cf55ce5c8531b790932253ddf01c80885588aad642372413bb355cde1ac2",
       "script_sha256": "078034c84365ba6dfb36de89c8c4df8639bab2e5b81da4e613461785df8db792"
+    },
+    {
+      "id": "beatexs",
+      "name": "Beatexs",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "beatexs.com"
+      ],
+      "path": "beatexs/",
+      "manifest_sha256": "edb49634b8075f510a50fc6014ec75d533ac50e15597931a16989fc7b766d961",
+      "script_sha256": "0db720b43e501fc08f261a6e93e45ad730a4ad37233f32032babf3b3a33b6954"
     },
     {
       "id": "bezsms",
@@ -144,6 +170,45 @@
       "script_sha256": "db339ca2ef777e2cd7576557b00aeabc444de9305d348176a1265d368f66db35"
     },
     {
+      "id": "clicknupload",
+      "name": "ClicknUpload",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "clicknupload.click",
+        "clicknupload.link",
+        "clicknupload.red",
+        "clicknupload.to",
+        "clicknupload.cc",
+        "clicknupload.co",
+        "clicknupload.org",
+        "clicknupload.com",
+        "clicknupload.me",
+        "clicknupload.club",
+        "clicknupload.online",
+        "clicknupload.download",
+        "clicknupload.vip",
+        "clicknupload.site",
+        "clicknupload.xyz",
+        "clicknupload.one",
+        "clicknupload.name",
+        "clicknupload.space",
+        "clickndownload.org",
+        "clickndownload.space",
+        "clickndownload.click",
+        "clickndownload.link",
+        "clickndownload.site",
+        "clickndownload.online",
+        "clicknupload.cfd",
+        "clickndownload.cloud",
+        "clickndownload.cfd"
+      ],
+      "path": "clicknupload/",
+      "manifest_sha256": "48df29379648da6e706c44e17810876c78626e0d3930408ea3844130a794f570",
+      "script_sha256": "a02bacccc6d3cda343facb8edbe1da8c9206cc1daf2fd764d5b4464f5f64807b"
+    },
+    {
       "id": "cloubix",
       "name": "Cloubix",
       "version": "1.0.0",
@@ -197,6 +262,19 @@
       "script_sha256": "548cba1015ede36ca3e5cb6e8fcf079ab67342aab9bbc322c368fed19231ac3c"
     },
     {
+      "id": "cosmobox",
+      "name": "CosmoBox",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "cosmobox.org"
+      ],
+      "path": "cosmobox/",
+      "manifest_sha256": "4bae6313e05399b838d0c295aa5247ef1bb3417911037369e62110736ddcdbdc",
+      "script_sha256": "7cfd3ff40c59e6268ee802d719ed24456738216ca2dd2210904d7cece429b567"
+    },
+    {
       "id": "crockdown",
       "name": "CrockDown",
       "version": "1.0.0",
@@ -208,6 +286,37 @@
       "path": "crockdown/",
       "manifest_sha256": "bc24197abb184748471da217e97badef3126e491ddf0d05d7768c06f34b4e773",
       "script_sha256": "cf338fddf76716abfe002f2ba87e0963790971fdca3a660bce269266238f7e7b"
+    },
+    {
+      "id": "dailyuploads",
+      "name": "Dailyuploads",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "dailyuploads.net",
+        "dailyuploads.cc",
+        "dailyuploads.im",
+        "dailyuploads.in",
+        "dailyuploads.io"
+      ],
+      "path": "dailyuploads/",
+      "manifest_sha256": "38b32a05ca8318dd802acd53d2ab0262e9b56baae5e2cdd4d90ee6e0b711f985",
+      "script_sha256": "98917f7c711716025e8c7a936c4f68123fcc393ec6b781b87e9c536f5cd659a6"
+    },
+    {
+      "id": "daofile",
+      "name": "Daofile",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "daofile.com",
+        "dsht.link"
+      ],
+      "path": "daofile/",
+      "manifest_sha256": "1f580fd0e6176762d07595d4c9e858e206413bea44a234b87b11b848bf7002a2",
+      "script_sha256": "853e8c20d54abe50770812ae16eabf3dc01fbb86d09114d5b9d3a46c7bb1e163"
     },
     {
       "id": "dashfile",
@@ -330,6 +439,21 @@
       "script_sha256": "c690d7310e29c8b651fb07a62ae03088db079f5a2278fbf18edce24517aa5e31"
     },
     {
+      "id": "downup",
+      "name": "Downup",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "downup.me",
+        "downup.space",
+        "dwp.la"
+      ],
+      "path": "downup/",
+      "manifest_sha256": "d0f3308c757a6ea8f2a8db9fe8063f6a909a0e46c4f2207197ee1981eb797361",
+      "script_sha256": "ab81afd42ca82e6dba7e62ff0a1d92a784f02284eef7c2a69b20d3576a986047"
+    },
+    {
       "id": "dropbox",
       "name": "Dropbox",
       "version": "1.0.0",
@@ -371,6 +495,32 @@
       "script_sha256": "f10f9a2287c33075804eff5177ce7f4b3f32ef3fc02a3ee41788a0b4ff0bc201"
     },
     {
+      "id": "europeup",
+      "name": "Europeup",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "europeup.com"
+      ],
+      "path": "europeup/",
+      "manifest_sha256": "f3acf95270d3887669efe018f09a20df38f89ad0f15401d9ca43006182fb101e",
+      "script_sha256": "2e26233763c5bd9d08bd2635a332186365f000a814402ec267f6b6172036c0dd"
+    },
+    {
+      "id": "ex-load",
+      "name": "Ex-Load",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "ex-load.com"
+      ],
+      "path": "ex-load/",
+      "manifest_sha256": "26f480b83173159d6ebef17e90a5d22955dc5bdc62d6900c3be884dc030affe9",
+      "script_sha256": "fb01570e91231188f45def819708f958e1e1549684dfea4ed0938df38916c44a"
+    },
+    {
       "id": "ezvn",
       "name": "Ezvn",
       "version": "1.0.0",
@@ -382,6 +532,119 @@
       "path": "ezvn/",
       "manifest_sha256": "d95d2478f3910571c5911834a30ab497df36575fdf2233f86f0319de85ea4228",
       "script_sha256": "932f64d1971fd7d3fc5ccbcd58d48b7fed720495542709b077a1d4eb41286dce"
+    },
+    {
+      "id": "fast-down",
+      "name": "Fast-Down",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "down.fast-down.com"
+      ],
+      "path": "fast-down/",
+      "manifest_sha256": "e7a16a179ceb7b20cd02ae6525acc216353f4705a30ef0084e9a5d0461784306",
+      "script_sha256": "cc7c3bf8cecc32b1e894fafacb53e636afe9e5148a78062a22122c4189c1e3d5"
+    },
+    {
+      "id": "fastbit",
+      "name": "Fastbit",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "fastbit.cc"
+      ],
+      "path": "fastbit/",
+      "manifest_sha256": "4d064421ce1ba459c7415b2ed5d952ed0fc8f619bbfb07789fa28c0e0d05c29d",
+      "script_sha256": "69960c8541cbeeb5aaf824fd9fb9ba9a79628a790d23121e7f92b0d332c3f959"
+    },
+    {
+      "id": "fastfile",
+      "name": "Fastfile",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "fastfile.cc"
+      ],
+      "path": "fastfile/",
+      "manifest_sha256": "e3512789fd14eb5efc9a3fab884b007103a236527cdaa847867715ce594fbfb8",
+      "script_sha256": "816bec4480437febd55ecfaaa662190c4e69908f44d29666ee0e62723dc2b9bf"
+    },
+    {
+      "id": "fastt",
+      "name": "Fastt",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "fastt.gg"
+      ],
+      "path": "fastt/",
+      "manifest_sha256": "a6565c907f8beca247e035012409e4cc8bcfd2cb164f50c2734f8a32e4f5ab45",
+      "script_sha256": "f00129f8fab25026b13b6f075a97642a9cb3095f2ba62af13b917fe171b0c479"
+    },
+    {
+      "id": "file-al",
+      "name": "File.al",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "file.al",
+        "1f.al"
+      ],
+      "path": "file-al/",
+      "manifest_sha256": "6782f57931bce9624fda7e34ea526a5767e6324c610c8c3b76928ef1ed91e728",
+      "script_sha256": "e4e547467f76b406d98f5b8abaf392db2c361e73b7c85c5bd4121989fd158b30"
+    },
+    {
+      "id": "file-me",
+      "name": "File-Me",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "file-me.top"
+      ],
+      "path": "file-me/",
+      "manifest_sha256": "549ee3d714aec263cb9513687ad400dc6d3c9b665bad173bb018cc8897a01bd0",
+      "script_sha256": "edb6f150b8fca557dbf5a1cb5de8ce3ef2435bde9f403e59bc81db00d47a8ee6"
+    },
+    {
+      "id": "file-upload",
+      "name": "File-Upload",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "file-upload.org",
+        "file-up.org",
+        "file-up.io",
+        "file-up.cc",
+        "file-up.com",
+        "file-upload.io",
+        "file-upload.cc",
+        "file-upload.com",
+        "file-upload.download"
+      ],
+      "path": "file-upload/",
+      "manifest_sha256": "158f0df07d16c4def2ad7885b374dc1a0c605cf8ad8056649d625ce58a8af63f",
+      "script_sha256": "b980ebe956b73d99d70d020f975769271be29b9686d1779fd8eaec011b2a6af8"
+    },
+    {
+      "id": "fileaxa",
+      "name": "Fileaxa",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "fileaxa.com"
+      ],
+      "path": "fileaxa/",
+      "manifest_sha256": "a16c8cfcdaf8738f99e9c28db9beb91d765ee3092b1fb27e99070ce311531872",
+      "script_sha256": "7eb8aba939a4653c3ad4c25f4b15a0fa73a6f7d24f5f6db586c344b17b1177e7"
     },
     {
       "id": "fileblade",
@@ -397,6 +660,36 @@
       "script_sha256": "dca8c8dc2a2dae06e5d99c2b5d2e3b646072a98f69e9ea9e52b4faf5fb2ac406"
     },
     {
+      "id": "filedd",
+      "name": "Filedd",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "filedd.com"
+      ],
+      "path": "filedd/",
+      "manifest_sha256": "3ea832d7401d4e06abca921c9a58c32aabdd2b37ca8ae11a08e9389a17434190",
+      "script_sha256": "008f3a5766f2307c230ef581e79bf4eb5742d1189ccabcdd8cf181dafc9f2222"
+    },
+    {
+      "id": "filedot",
+      "name": "Filedot",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "filedot.sc",
+        "filedot.st",
+        "filedot.to",
+        "filedot.top",
+        "filedot.xyz"
+      ],
+      "path": "filedot/",
+      "manifest_sha256": "3f969d6a214470a2d7ba1dd14c092fda7e9fe4a5bc972955fc73d069a339e022",
+      "script_sha256": "cd3b38f484fd50b9e6eb695040c95c1a22374b59dfb69d2d65c4e590cb7ceaa5"
+    },
+    {
       "id": "filefactory",
       "name": "FileFactory",
       "version": "1.0.0",
@@ -408,6 +701,32 @@
       "path": "filefactory/",
       "manifest_sha256": "131ace99f344b708d8f7ff8a1e17f70a9ed07bcabcd2e9962ac473da2d2cfb65",
       "script_sha256": "c6e3ce6f9c2a66aea38ab3cbc250d170fdcfddcf70a626a462e916b8be8e8221"
+    },
+    {
+      "id": "filekeeper",
+      "name": "Filekeeper",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "filekeeper.net"
+      ],
+      "path": "filekeeper/",
+      "manifest_sha256": "85ba3374585a7e59f19cd637de5bfa9fa1a30292c5b0bd5c0b1d5fcb2861737f",
+      "script_sha256": "c83b064d0440d4e59b1593462c8db86849bf5b2ef98ddb44bae904da3197f62a"
+    },
+    {
+      "id": "fileland",
+      "name": "Fileland",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "fileland.io"
+      ],
+      "path": "fileland/",
+      "manifest_sha256": "fdbce6c2f11b2dcecdf0d30899060f11aba401901efc4f9a990c603ad0118a25",
+      "script_sha256": "a4d32f2b3f548e6ad720c0135f8806362c91993dc2abaa1b5b90d73ec4cb7619"
     },
     {
       "id": "filepv",
@@ -449,6 +768,19 @@
       "script_sha256": "066e48e692050027400503c9cb5bbd316599dfaeb97292be3e797278bdb9bbba"
     },
     {
+      "id": "fileserve",
+      "name": "Fileserve",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "fileserve.com"
+      ],
+      "path": "fileserve/",
+      "manifest_sha256": "f3748557d932d90813fb6daa477373dc98125ff54b4fc8f96c56a2a48859e02b",
+      "script_sha256": "30e3d1a62e11e1c6e9f3b7cc18e484a7d5cdae2650c0e1cf633ecab9a5dbb1a4"
+    },
+    {
       "id": "filesmonster",
       "name": "FilesMonster",
       "version": "1.0.0",
@@ -460,6 +792,47 @@
       "path": "filesmonster/",
       "manifest_sha256": "52e8868ea345152d7952944ac2927df01fef366c106a08ade698eca3651fe36b",
       "script_sha256": "3434092c13f6c592d6d0682141def6de170a7fdc36e089d4c30e4a7c69c644c7"
+    },
+    {
+      "id": "filespace",
+      "name": "Filespace",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "filespace.com",
+        "spaceforfiles.com"
+      ],
+      "path": "filespace/",
+      "manifest_sha256": "238b134c6ebd7a2afa6b7fcb0c7f347330ef817b98c10b3436c9d1e2085dc864",
+      "script_sha256": "c43d3a9a527528435c9c62ad0c4e40d7b29407e45a82b442aef81291258a4b72"
+    },
+    {
+      "id": "filespayout",
+      "name": "Filespayout",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "filespayout.com",
+        "filespayouts.com"
+      ],
+      "path": "filespayout/",
+      "manifest_sha256": "c2d6a95a21c2f93d3b642e31ba5cf7b30920035bd242369ba6b7c2d1e6c6d647",
+      "script_sha256": "3a162383504a0eed16feae281b270e22a464ec4b4a5b4df3c79595c1d2cfefe2"
+    },
+    {
+      "id": "filestore",
+      "name": "Filestore",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "filestore.me"
+      ],
+      "path": "filestore/",
+      "manifest_sha256": "cd5c1a477f00399ff219a8c0566d13e95c8e5aa580b2a1333e50499ab9372436",
+      "script_sha256": "4e32751320b1797c5902765f5368964c642fdeac4c7a01865928aeb6505d5316"
     },
     {
       "id": "fileupload",
@@ -488,6 +861,32 @@
       "script_sha256": "81d3b9f9797bf27f2775f4851d83755417ec21947ac6d9137d4e9b68b4ce4cad"
     },
     {
+      "id": "filezz",
+      "name": "Filezz",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "filezz.cloud"
+      ],
+      "path": "filezz/",
+      "manifest_sha256": "8ef03a82f92f99da8d1d0931172d11524d88076a4d0a3612c137ba52ccd04f55",
+      "script_sha256": "264f7bcff580ca7d5d67323421aed73e5b1ad59cb2f5a67c68235c63e4db1018"
+    },
+    {
+      "id": "filoz",
+      "name": "Filoz",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "filoz.net"
+      ],
+      "path": "filoz/",
+      "manifest_sha256": "1a4913b8558dce423c3e50b99611c0e98c99794406326061b86edba4dbafe3d7",
+      "script_sha256": "46e199f71a0af0ee11967dabc2e9d87c7fca5ca80c357f2c2bf25e543e0f3864"
+    },
+    {
       "id": "firefiles",
       "name": "Firefiles",
       "version": "1.0.0",
@@ -499,6 +898,19 @@
       "path": "firefiles/",
       "manifest_sha256": "ffbc81c0f6e30dc03b2518180dace20febbacb87cb08f29d873121a67f9ff638",
       "script_sha256": "c4d58a8ed406aa8036925088ffaa63b910d165a49439d07199b39fbf1e125f7a"
+    },
+    {
+      "id": "fireget",
+      "name": "FireGet",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "fireget.com"
+      ],
+      "path": "fireget/",
+      "manifest_sha256": "6e79f1ff655623c3df31ca99c62e694c91387be2e5361a38e993595aed0bf996",
+      "script_sha256": "835d6c50e8418d92973142f17afb6426a5f6e426b10ef6ec7659bd329c5a68b4"
     },
     {
       "id": "flashbit",
@@ -514,6 +926,20 @@
       "script_sha256": "5a8e87baa76192fb59b84dc90d53f5fecc31f8d5979b257a6d2922d474df7cb2"
     },
     {
+      "id": "florenfile",
+      "name": "Florenfile",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "florenfile.com",
+        "lafile.com"
+      ],
+      "path": "florenfile/",
+      "manifest_sha256": "a70ce0c9d3d296dc695195040c2b9a46d56a19f3b0da9200578b2d086b68cc14",
+      "script_sha256": "96713a7e85cf0d7c98cd678170aaa2bed217630bd94ff6cfed8ef7be24c384fb"
+    },
+    {
       "id": "forafile",
       "name": "Forafile",
       "version": "1.0.0",
@@ -525,6 +951,23 @@
       "path": "forafile/",
       "manifest_sha256": "3bf0589ff4dbaa3a725cb2d2ec2bd566891e5fcf9879b7f7e9d628cf91de392f",
       "script_sha256": "276823235c0d5e24aab04ef676a9c423061046fe331b743481b1176170400075"
+    },
+    {
+      "id": "freedl",
+      "name": "Freedl",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "freedl.ink",
+        "frdl.to",
+        "frdl.io",
+        "frdl.is",
+        "frdl.my"
+      ],
+      "path": "freedl/",
+      "manifest_sha256": "73712dc79aef6059cc492d616d6b2903316781c631800fb3caa44695e07ba93b",
+      "script_sha256": "aba36218717ad6145f4cd818125818226073d742151a68fcc4b403c9d2058a19"
     },
     {
       "id": "googledrive",
@@ -579,6 +1022,53 @@
       "path": "hitfile/",
       "manifest_sha256": "1031156e35da9c655743930fdc63294ef44af1eb1447c1eb9705497e7147bcf5",
       "script_sha256": "41211196f26acec055ec71722862b620e549690aa6fa740906dff8ca59e322a2"
+    },
+    {
+      "id": "hot4share",
+      "name": "Hot4share",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "hot4share.com"
+      ],
+      "path": "hot4share/",
+      "manifest_sha256": "ab03144ac4d8e8783cc00a2e64460584c6b6c804d7c6d89cf23ee70f597c3e2e",
+      "script_sha256": "91d9482be02ac70f8e0faa97b506272adc69acd7bb0b47c73543ec3f629d64b9"
+    },
+    {
+      "id": "hxfile",
+      "name": "Hxfile",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "hxfile.co"
+      ],
+      "path": "hxfile/",
+      "manifest_sha256": "b7b6986ef540b6d805b4763e621a7c2a1452c9d14388639cf2c9f3834876c133",
+      "script_sha256": "4f149b29bb3414cfe65d72bc1945a45e07f0be740f2191e72c2d3b9e97f50711"
+    },
+    {
+      "id": "indishare",
+      "name": "IndiShare",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "indishare.org",
+        "indishare.cc",
+        "indi-share.com",
+        "indishare.co",
+        "indishare.com",
+        "indishare.me",
+        "india-share.com",
+        "news4town.com",
+        "down-indi1.com"
+      ],
+      "path": "indishare/",
+      "manifest_sha256": "73c1aa8785262a6591964dfe61cdb46c2ee35f4b6a309044602994efe923a694",
+      "script_sha256": "54e835216b1978bc1c7874b860b7d9b677e38893508dcc924e644ebab728b787"
     },
     {
       "id": "katfile",
@@ -637,6 +1127,22 @@
       "script_sha256": "6a2a2df0c459d0388493302e31df7cb655ac2e4bc24706479edab6de17a3bd3c"
     },
     {
+      "id": "mdiaload",
+      "name": "Mdiaload",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "down.mdiaload.com",
+        "filedown.org",
+        "giga-down.com",
+        "earn4files.com"
+      ],
+      "path": "mdiaload/",
+      "manifest_sha256": "56b7e141431199c97059b0fbab7cd9c853035ca349557f204c52da09dd2fa42d",
+      "script_sha256": "c60b00db896eb22f8988c23311d8ac5314297627b81d1a69e5548190e482a9bd"
+    },
+    {
       "id": "mediafire",
       "name": "MediaFire",
       "version": "1.0.0",
@@ -665,6 +1171,22 @@
       "script_sha256": "1cdada4caa3b763f2ede9e881ac5277c920329cf379bc3a782ece8c7adb9090c"
     },
     {
+      "id": "mega4upload",
+      "name": "Mega4upload",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "mega4upload.net",
+        "mega4upload.com",
+        "mega4up.org",
+        "mega4up.com"
+      ],
+      "path": "mega4upload/",
+      "manifest_sha256": "2c13aa44e14f8621604fc5ac1b6590fb6e539cd5116760b880e72afc8c2960fd",
+      "script_sha256": "b9e57c64f0413d069a054d552869f6f64f4adcdb24a43986fa7955873226cb49"
+    },
+    {
       "id": "megadb",
       "name": "Megadb",
       "version": "1.0.0",
@@ -676,6 +1198,34 @@
       "path": "megadb/",
       "manifest_sha256": "7dbfe31de8d0ab23b9586c06e7c04bc66eb90b7adcfe8a3e87c66c4c3333874a",
       "script_sha256": "17b978f4afa8c1d2fda88e913614391bce70ef2ef0037fb74f32586a18877252"
+    },
+    {
+      "id": "mexashare",
+      "name": "Mexashare",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "mexa.sh",
+        "mexashare.com",
+        "mx-sh.net"
+      ],
+      "path": "mexashare/",
+      "manifest_sha256": "b66518deda512278b7b2b1218e3bfd7d36fdd5d9fd76ee5de9f445b012db9dbd",
+      "script_sha256": "97f5c7d09b078e4ff86493f848ba0fa5c0e7011d7b4e94a3a8f8fc5e01f057b2"
+    },
+    {
+      "id": "mixshared",
+      "name": "MixShared",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "mixshared.com"
+      ],
+      "path": "mixshared/",
+      "manifest_sha256": "2245cd9685b2006c3a9d4e3e24f8d1567d7194cfd199eb93621e02a3c6f33d2d",
+      "script_sha256": "634c0d5eb3641aa5d07f877d469124d659d3daddc83252230a261ebbe2d27d58"
     },
     {
       "id": "modsbase",
@@ -691,6 +1241,19 @@
       "path": "modsbase/",
       "manifest_sha256": "7dddbf31ed4fa0e4560fe00912bc9501bab26bef42fbff6451c23dc9e460d3ea",
       "script_sha256": "de2afbf5bde6da30127050e302ed84652104d2a6816f2552f48a8adfc5183cfc"
+    },
+    {
+      "id": "moondl",
+      "name": "Moondl",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "moondl.com"
+      ],
+      "path": "moondl/",
+      "manifest_sha256": "3a7d14919472b96aea8d23724d162ab35b13bdf66ca0f6c05f2dc2c4427dec2a",
+      "script_sha256": "53443ce0d4ade07f1e8844f4de4f7c33ce9cece38c70730e69e9289534373bd3"
     },
     {
       "id": "mwdy",
@@ -718,6 +1281,19 @@
       "path": "myfiles/",
       "manifest_sha256": "572f65614c5cd4579865cd9f46198e5a41e69a0914b6a6a49970257b1773cde6",
       "script_sha256": "2f2749a7a214185d5239bb923907012d9caf349852d3fc3571cbff604fa67e14"
+    },
+    {
+      "id": "nelion",
+      "name": "Nelion",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "nelion.me"
+      ],
+      "path": "nelion/",
+      "manifest_sha256": "789c1a6d72f10867945e5449cd41bc62da55e4ef35e482faefe3f2d876324203",
+      "script_sha256": "1577257678f986d09ac1136dfc51840906be3870feb06999e9cca21ada048fad"
     },
     {
       "id": "nitroflare",
@@ -839,6 +1415,32 @@
       "script_sha256": "759f58fd9d18a5550644314ce5848cdaba7a6ef3d885351f6f6bc5938c02055b"
     },
     {
+      "id": "qtyfiles",
+      "name": "QtyFiles",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "qtyfiles.com"
+      ],
+      "path": "qtyfiles/",
+      "manifest_sha256": "6e87e9890ad9ed1c1309952d3f5d979316dc0554f84e54929235d3cf68029a2b",
+      "script_sha256": "aaa2899488eee2bf81077a24d8092f9b6313b0be255bd86c9c242807dddb82bb"
+    },
+    {
+      "id": "rapidcloud",
+      "name": "Rapidcloud",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "rapidcloud.cc"
+      ],
+      "path": "rapidcloud/",
+      "manifest_sha256": "924083388a2b51788bdeaf31b0beecb05c425335057a26418adbf8956b8d112c",
+      "script_sha256": "ee29635eeddf8b47a9f796472e38fe390b1900b05443d748bd58d4f6d2b8084f"
+    },
+    {
       "id": "rapidfileshare",
       "name": "RapidFileShare",
       "version": "1.0.0",
@@ -865,6 +1467,45 @@
       "path": "rapidgator/",
       "manifest_sha256": "08ff65098eb8e907046b7c1089c6608d29cb77448df372cccbca5b80f9a6aef6",
       "script_sha256": "54c0d272a7c23f37b021cd2fa52ba34891e9b364421e9198255496782e21b40c"
+    },
+    {
+      "id": "rapidx",
+      "name": "RapidX",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "rapidx.cloud"
+      ],
+      "path": "rapidx/",
+      "manifest_sha256": "c676dc5f5ff5bc3cd5084916c6789448e2e6ea803846d333c03c58db170c25c5",
+      "script_sha256": "31d5a7384c4409d78e561bcb77f0d4470dd5ddd7c48065e82aaec52df128baf0"
+    },
+    {
+      "id": "rarefile",
+      "name": "RareFile",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "rarefile.net"
+      ],
+      "path": "rarefile/",
+      "manifest_sha256": "2728608fae6f0e6ee0c8176ca1a25ede61e05f13fd3fccb4df45252225d92e14",
+      "script_sha256": "00d03607f5747a3e3e6722741b4545a1e38de59f5dec0dd8434fe3d188758e61"
+    },
+    {
+      "id": "rarlink",
+      "name": "Rarlink",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "rarlink.com"
+      ],
+      "path": "rarlink/",
+      "manifest_sha256": "a40e3fbc1a5eb1128bf693f1d849912231bec900336cccaaa6d0d2c06ffd50f8",
+      "script_sha256": "47504d9f50840bfad9301440300539818fb6f6205b4252cf82c9019334e55e6d"
     },
     {
       "id": "realdebrid",
@@ -904,6 +1545,19 @@
       "script_sha256": "abac90edfebf18e9601811b9dacc10740ff435452651c2649b38aed5aad0f2c6"
     },
     {
+      "id": "safedock",
+      "name": "Safedock",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "safedock.io"
+      ],
+      "path": "safedock/",
+      "manifest_sha256": "d8f02c39db079ed98ede4c3904ccab8d387452e325b2f2ca0aaf7145f32fe50c",
+      "script_sha256": "d1650e15020d71db54e4108fae7d307e426c247c38c42c492741c296f81f8b26"
+    },
+    {
       "id": "sakurafile",
       "name": "Sakurafile",
       "version": "1.0.0",
@@ -915,6 +1569,19 @@
       "path": "sakurafile/",
       "manifest_sha256": "e93d6c75f89e6e1e410b0cefc5c98f44864275cd63743918e48873e3beb697b1",
       "script_sha256": "8d277e3381676039a91f6111a4f5deeaf5486ca7d1c5a82eacb3a19581a27554"
+    },
+    {
+      "id": "seedgrabber",
+      "name": "Seedgrabber",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "seedgrabber.com"
+      ],
+      "path": "seedgrabber/",
+      "manifest_sha256": "ad8ffdfb60a296d1ea3a9ab59003a8f4cdd17009048e41bb43020d4adfe7e1dc",
+      "script_sha256": "41e0408ee03f7a562b5fa7e6ad619ae5c3730339e3eef7e1637201f32d9f2eb4"
     },
     {
       "id": "silkfile",
@@ -1078,6 +1745,49 @@
       "script_sha256": "bc2e3fce0500d501edfe90c6b7e75f625eb2bde744b5b5a174e33949d1b43088"
     },
     {
+      "id": "upload-4ever",
+      "name": "Upload-4ever",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "upload-4ever.com",
+        "up-4ever.org",
+        "up-4ever.com",
+        "up-4ever.net",
+        "up-4.net"
+      ],
+      "path": "upload-4ever/",
+      "manifest_sha256": "f80c9823c9f49377fdab159dd9daf84825aecde959a2232c7bd88b6d5e655555",
+      "script_sha256": "90a3c57a7414f6a00e9c177cb83fb89f4d446a53ddc5ff6e1ce0462238336b40"
+    },
+    {
+      "id": "upload-tn",
+      "name": "Upload.tn",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "upload.tn"
+      ],
+      "path": "upload-tn/",
+      "manifest_sha256": "230ff674969f41e0b25df00b6d8ca68422b610c9bc4cb0575f0921624d38fa44",
+      "script_sha256": "91f1657cc11177fa9d51e4fbd58bde219adcd660053b5d5ddcedbe6274b034d3"
+    },
+    {
+      "id": "upload42",
+      "name": "Upload42",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "upload42.com"
+      ],
+      "path": "upload42/",
+      "manifest_sha256": "8e074a78bb5baf22c6e2cd342c287be5c183014e611ce11177d142559a97dcff",
+      "script_sha256": "6052e3120f45a5c9f5c6050847483cd3ef03e523c33999c58e1563aa2c30138b"
+    },
+    {
       "id": "uploadao",
       "name": "Uploadao",
       "version": "1.0.0",
@@ -1089,6 +1799,34 @@
       "path": "uploadao/",
       "manifest_sha256": "fc2bde162ac292731298463a2fb7122f9321864de70351656958388740c1f232",
       "script_sha256": "a02e8ea9cad9cf65a8210d06adb3a6f0a15d90cd127b7accf482d2dea5a81c6f"
+    },
+    {
+      "id": "uploadboy",
+      "name": "UploadBoy",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "uploadboy.com",
+        "uploadboy.me",
+        "uploadb.me"
+      ],
+      "path": "uploadboy/",
+      "manifest_sha256": "7f7b338a59ca560772d01fa241c05e4957e762966399ca34aa958bed9ee8bbf2",
+      "script_sha256": "969f3c702179aa52771f3eb188fafc57ad5f07b196ea8b7a989e523799671950"
+    },
+    {
+      "id": "uploadcloud",
+      "name": "UploadCloud",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "uploadcloud.pro"
+      ],
+      "path": "uploadcloud/",
+      "manifest_sha256": "dee6fea4656a14d42cb94b9fbba119b05a85f60fc1fb10aef4799869d964f5ad",
+      "script_sha256": "4132a5b9e55234d12d8113921a356653bf9ec18af4e9437d9ff201d9bdb0f1a1"
     },
     {
       "id": "uploadflix",
@@ -1134,6 +1872,21 @@
       "script_sha256": "ac3bfbae734c10382e8e8468f9b94ec0c35162a33d36729ca63529d893a29851"
     },
     {
+      "id": "uploadhub",
+      "name": "UploadHub",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "uploadhub.dad",
+        "uploadhub.wf",
+        "uploadhub.ws"
+      ],
+      "path": "uploadhub/",
+      "manifest_sha256": "3d09e092cab09ad964d091cd2161e2fe0eb6b21c24ffcac1740a854eab787ecd",
+      "script_sha256": "17ea4f11af92e465b7eda934b2dc66712a3a65363905f983c86cbabf42e58460"
+    },
+    {
       "id": "uploadking",
       "name": "Uploadking",
       "version": "1.0.0",
@@ -1145,6 +1898,34 @@
       "path": "uploadking/",
       "manifest_sha256": "75d988f6bbe594952f048013e8bc08630fa510400cf7f22e7c5493ea489b57d2",
       "script_sha256": "ba63ca50885aa2eabe68bf7c49b10a1302c76f7173644eec5450c4af2e209333"
+    },
+    {
+      "id": "uploadmall",
+      "name": "Uploadmall",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "uploadmall.com"
+      ],
+      "path": "uploadmall/",
+      "manifest_sha256": "6be2f19607e5326060ea19d1441b59c4baafe5fa7419aa510e03fa00e66a031d",
+      "script_sha256": "c3205a8476fe2c20e19365e651fd967d80612b663d7ffdded6e9b39b3d59a13f"
+    },
+    {
+      "id": "uploadrar",
+      "name": "Uploadrar",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "uploadrar.com",
+        "uploadrar.net",
+        "cloud.getpczone.com"
+      ],
+      "path": "uploadrar/",
+      "manifest_sha256": "bc691e3d4ccd439e1faa3c09eae75767ca0e6258b82355ae6409932ea53d27c5",
+      "script_sha256": "eeb3a70e5f886444bbf8860a6dcec9b0a297b4757bb2f4da6d742ce728e08dbd"
     },
     {
       "id": "uploadscloud",
@@ -1201,6 +1982,19 @@
       "script_sha256": "abd9e8c5e4ae61d66f06e6892df8a2dccd3440963eb4b9fa5a88ab90e7ef0047"
     },
     {
+      "id": "usersdrive",
+      "name": "Usersdrive",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "usersdrive.com"
+      ],
+      "path": "usersdrive/",
+      "manifest_sha256": "29c991603c33dc906bfeb8d9e3eba85130a797b42b84f299117ac0e8aef9e391",
+      "script_sha256": "84ef7f442a3c9cf7340439a3e5ef8df7b3ebb29da86c5493338c845a5b2d3be8"
+    },
+    {
       "id": "uupbom",
       "name": "Uupbom",
       "version": "1.0.0",
@@ -1228,6 +2022,32 @@
       "path": "vimeo/",
       "manifest_sha256": "c5c7acddbf91d15fc523f7d6dcc2de4f1006a7f2b8d1a853a29816e0371a14ac",
       "script_sha256": "8c2607cf662b7d78cf57446f07092d74af8bfc4cfca6aa3ed7a122b412af543b"
+    },
+    {
+      "id": "vipfile",
+      "name": "Vipfile",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "vipfile.cc"
+      ],
+      "path": "vipfile/",
+      "manifest_sha256": "eaba95e66acab75fcb7a647103634afa0332e6ce4f7f3e4973e2ac13e9b8bf54",
+      "script_sha256": "31b8401562185878f99982dad15eaf98759a223d19891dc9080907a4eabc5ab1"
+    },
+    {
+      "id": "wayshare",
+      "name": "Wayshare",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "wayshare.cc"
+      ],
+      "path": "wayshare/",
+      "manifest_sha256": "972b99c2ea60c70f45c97ecf1962899e4410c0ad670444c0e5f3d78a7ccb1dee",
+      "script_sha256": "d99a32599a3204d46f29d72c81e130fbdcedb63ed6e44ce4bc2d1ebfdf9ff7de"
     },
     {
       "id": "wetafiles",
@@ -1267,6 +2087,46 @@
       "path": "world-files/",
       "manifest_sha256": "8cd015408573ed1780f3f3ff1302cef296b8751e43a048001edc2592fdaad77b",
       "script_sha256": "f2890c5676e390997d78ef46625bff6e0ef415afc648e848bfe79621ca49da36"
+    },
+    {
+      "id": "wupfile",
+      "name": "Wupfile",
+      "version": "1.0.0",
+      "api": 4,
+      "author": "Nimbus",
+      "domains": [
+        "wupfile.com",
+        "salefiles.com"
+      ],
+      "path": "wupfile/",
+      "manifest_sha256": "161bcc73c3ff7c2d43cbb607471387c9d1b1efb167b28a438d634f511cc28555",
+      "script_sha256": "ff692d9f2d66195c6799ab5fb18d9006291629b8004a25601124dd847cd0c35d"
+    },
+    {
+      "id": "xdisk",
+      "name": "Xdisk",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "xdisk.site"
+      ],
+      "path": "xdisk/",
+      "manifest_sha256": "5bb25cdc36f299d103471e047dc4f9ae2357e0df4712ea98847ed88fd447b74f",
+      "script_sha256": "7629775e9ad02d521d1073f22b5b6060e3e9675bcfb88426269c532e7fd03cd8"
+    },
+    {
+      "id": "xubster",
+      "name": "Xubster",
+      "version": "1.0.0",
+      "api": 3,
+      "author": "Nimbus",
+      "domains": [
+        "xubster.com"
+      ],
+      "path": "xubster/",
+      "manifest_sha256": "41c6657b0cfa9dde35675b2234ef14b8251a91d73148633a3608215e24de6c5a",
+      "script_sha256": "58f690e076554ac4c4718951ec2bb0f067c460ba84247666f223bdcb5a7c99ce"
     }
   ]
 }

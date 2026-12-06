@@ -1,0 +1,29 @@
+# clicknupload.click (also clicknupload.link, clicknupload.red, clicknupload.to, clicknupload.cc,
+# clicknupload.co, clicknupload.org, clicknupload.com, clicknupload.me, clicknupload.club,
+# clicknupload.online, clicknupload.download, clicknupload.vip, clicknupload.site,
+# clicknupload.xyz, clicknupload.one, clicknupload.name, clicknupload.space, clickndownload.org,
+# clickndownload.space, clickndownload.click, clickndownload.link, clickndownload.site,
+# clickndownload.online, clicknupload.cfd, clickndownload.cloud, clickndownload.cfd): an
+# XFileSharing site. Free downloads with the site's countdown and captcha, premium downloads with
+# an account. The steps are in the bundled xfilesharing library. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "clicknupload"
+name = "ClicknUpload"
+version = "1.0.0"
+api = 3
+author = "Nimbus"
+
+[links]
+domains = ["clicknupload.click", "clicknupload.link", "clicknupload.red", "clicknupload.to", "clicknupload.cc", "clicknupload.co", "clicknupload.org", "clicknupload.com", "clicknupload.me", "clicknupload.club", "clicknupload.online", "clicknupload.download", "clicknupload.vip", "clicknupload.site", "clicknupload.xyz", "clicknupload.one", "clicknupload.name", "clicknupload.space", "clickndownload.org", "clickndownload.space", "clickndownload.click", "clickndownload.link", "clickndownload.site", "clickndownload.online", "clicknupload.cfd", "clickndownload.cloud", "clickndownload.cfd"]
+patterns = [
+  '^https?://(?:www\.)?(?:clicknupload\.click|clicknupload\.link|clicknupload\.red|clicknupload\.to|clicknupload\.cc|clicknupload\.co|clicknupload\.org|clicknupload\.com|clicknupload\.me|clicknupload\.club|clicknupload\.online|clicknupload\.download|clicknupload\.vip|clicknupload\.site|clicknupload\.xyz|clicknupload\.one|clicknupload\.name|clicknupload\.space|clickndownload\.org|clickndownload\.space|clickndownload\.click|clickndownload\.link|clickndownload\.site|clickndownload\.online|clicknupload\.cfd|clickndownload\.cloud|clickndownload\.cfd)/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1

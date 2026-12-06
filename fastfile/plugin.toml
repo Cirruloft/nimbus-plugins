@@ -1,0 +1,33 @@
+# fastfile.cc: an XFileSharing site. Free downloads with the site's countdown and captcha, premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "fastfile"
+name = "Fastfile"
+version = "1.0.0"
+api = 4
+author = "Nimbus"
+
+[links]
+domains = ["fastfile.cc"]
+patterns = [
+  '^https?://(?:www\.)?fastfile\.cc/(?:d/|e/|embed-)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '>\s*Your IP was banned by administrator'
+error = "unavailable"
+minutes = 360
+
+[[errors]]
+match = 'n order to protect your privacy, your account has been blocked'
+error = "account_unavailable"
+minutes = 30
