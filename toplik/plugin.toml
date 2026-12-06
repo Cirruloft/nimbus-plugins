@@ -1,0 +1,19 @@
+# toplik.pl: Turnstile in front of a form whose answer is the file; videos have a direct link.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "toplik"
+name = "Toplik"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["toplik.pl"]
+patterns = ['(?i)^https?://(?:www\.)?toplik\.pl/(?P<id>[a-f0-9]{8})(?:/(?P<name>[^/#?]+))?/?(?:[?#]|$)']
+
+[features]
+free = "captcha"
+
+[limits]
+free_connections = 1

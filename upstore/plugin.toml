@@ -1,0 +1,54 @@
+# upstore.net: slow free downloads with a countdown and a captcha; premium accounts.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "upstore"
+name = "Upstore"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["upstore.net", "upsto.re"]
+patterns = [
+  '(?i)^https?://(?:www\.)?(?:upstore\.net|upsto\.re)/(?P<id>[A-Za-z0-9]{2,})(?:/(?P<name>[^/?#]+))?/?(?:[?#]|$)',
+]
+exclude = [
+  '(?i)^https?://(?:www\.)?(?:upstore\.net|upsto\.re)/(?:faq|terms|dmca|privacy|premium|contacts|imprint|account|stat|load|main|captcha)(?:[/?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = 'It is strange, but you have reached a download limit for today'
+error = "account_unavailable"
+minutes = 5
+
+[[errors]]
+match = 'Please wait (\d+) minutes before downloading next file'
+error = "wait"
+minutes_group = 1
+
+[[errors]]
+match = 'limit for today|several files recently'
+error = "wait"
+minutes = 180
+
+[[errors]]
+match = 'File size is larger than|it can be downloaded only with premium|>\s*This file is available only for Premium users'
+error = "premium_required"
+
+[[errors]]
+match = '>\s*Server for free downloads is overloaded<|Sorry, download server with your file is temporarily unavailable'
+error = "unavailable"
+minutes = 30
+
+[[errors]]
+match = '>\s*Server with file not found<'
+error = "unavailable"
+minutes = 60

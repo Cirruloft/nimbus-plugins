@@ -1,0 +1,19 @@
+# girlshare.ro: the file is the answer to the page's form, or a link hidden in it.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "girlshare"
+name = "GirlShare"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["girlshare.ro"]
+patterns = ['(?i)^https?://(?:[\w.]+\.)?girlshare\.ro/(?P<id>[0-9.]+)/?(?:[?#]|$)']
+
+[features]
+free = "supported"
+
+[limits]
+free_connections = 1

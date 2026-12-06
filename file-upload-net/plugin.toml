@@ -1,0 +1,23 @@
+# file-upload.net: files behind a form with an invisible reCAPTCHA, and pictures.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "file-upload-net"
+name = "File-Upload.net"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["file-upload.net"]
+patterns = [
+  '(?i)^https?://(?:www\.|en\.)?file-upload\.net/(?:member/)?download-(?P<id>\d+)/(?P<name>[^?#]*?)\.html',
+  '(?i)^https?://(?:www\.|en\.)?file-upload\.net/member/data3\.php\?user=(?P<user>[^&#]*)&name=(?P<name>[^&#]*)',
+  '(?i)^https?://(?:www\.|en\.)?file-upload\.net/(?P<view>view-\d+/[^?#]*?\.html|member/view_\d+_[^?#]*?\.html)',
+]
+
+[features]
+free = "captcha"
+
+[limits]
+free_connections = 1

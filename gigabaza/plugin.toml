@@ -1,0 +1,24 @@
+# gigabaza.ru: documents as archives; the file is the answer to the page's form.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "gigabaza"
+name = "Gigabaza"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["gigabaza.ru"]
+patterns = ['(?i)^https?://(?:www\.)?gigabaza\.ru/download/(?P<id>\d+)\.html']
+
+[features]
+free = "captcha"
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '>\s*Ошибка скачивания по рекапче'
+error = "unavailable"
+minutes = 5

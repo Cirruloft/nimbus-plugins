@@ -1,0 +1,16 @@
+# zincdrive.com: a gateway and three countdowns before the site generates the link.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "zincdrive"
+name = "ZincDrive"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["zincdrive.com", "zdrive.to"]
+patterns = ['^https?://(?:www\.)?(?:zincdrive\.com|zdrive\.to)/(?P<id>[a-zA-Z0-9]{12})/?(?:[?#]|$)']
+
+[features]
+free = "supported"

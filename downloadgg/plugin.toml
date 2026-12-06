@@ -1,0 +1,19 @@
+# download.gg: the file is the answer to the page's download form.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "downloadgg"
+name = "Download.gg"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["download.gg"]
+patterns = ['(?i)^https?://(?:www\.)?download\.gg/(?:analyz|file|iframe)-(?P<id>\d+_[a-f0-9]{16})']
+
+[features]
+free = "supported"
+
+[limits]
+free_connections = 1

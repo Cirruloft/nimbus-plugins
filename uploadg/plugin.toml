@@ -1,0 +1,16 @@
+# uploadg.com: shared files behind a Turnstile check and a countdown.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "uploadg"
+name = "UploadG"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["uploadg.com"]
+patterns = ['^https?://(?:www\.)?uploadg\.com/drive/s/(?P<id>[a-zA-Z0-9]{30})']
+
+[features]
+free = "captcha"

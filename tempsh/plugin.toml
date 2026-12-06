@@ -1,0 +1,19 @@
+# temp.sh: files kept for a few days; the file is the answer to the page's download form.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "tempsh"
+name = "Temp.sh"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["temp.sh"]
+patterns = ['^https?://(?:www\.)?temp\.sh/(?P<id>[A-Za-z0-9]+)/(?P<name>[^/?#]+)']
+
+[features]
+free = "supported"
+
+[limits]
+free_connections = 1

@@ -1,0 +1,20 @@
+# getshared.com: uploads as one archive, with a password where the uploader set one.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "getshared"
+name = "GetShared"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["getshared.com"]
+patterns = ['^https?://(?:www\.)?getshared\.com/(?P<id>[A-Za-z0-9]{8})/?(?:[?#]|$)']
+exclude = ['(?i)^https?://(?:www\.)?getshared\.com/(?:features|download|settings|password|register|handlers)/?(?:[?#]|$)']
+
+[features]
+free = "supported"
+
+[limits]
+free_connections = 1

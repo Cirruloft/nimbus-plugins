@@ -1,0 +1,19 @@
+# hostuje.net: the page's form, at times with a reCAPTCHA, redirects to the file.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "hostuje"
+name = "Hostuje"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["hostuje.net"]
+patterns = ['(?i)^https?://(?:[\w.]+\.)?hostuje\.net/file\.php\?id=(?P<id>[a-zA-Z0-9]+)']
+
+[features]
+free = "captcha"
+
+[limits]
+free_connections = 1

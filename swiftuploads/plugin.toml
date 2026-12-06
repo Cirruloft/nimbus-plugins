@@ -1,0 +1,18 @@
+# swiftuploads.com and the sites that run the same script (uploadzap.com, akirabox.com,
+# filearn.top, up4share.org). Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "swiftuploads"
+name = "SwiftUploads"
+version = "1.0.0"
+api = 10
+author = "Nimbus"
+
+[links]
+domains = ["swiftuploads.com", "uploadzap.com", "akirabox.com", "akirabox.to", "filearn.top", "up4share.org"]
+patterns = [
+  '(?i)^https?://(?:www\.)?(?:swiftuploads\.com|uploadzap\.com|akirabox\.(?:com|to)|filearn\.top|up4share\.org)/(?P<id>[A-Za-z0-9]+)/file/?(?:[?#]|$)',
+]
+
+[features]
+free = "captcha"

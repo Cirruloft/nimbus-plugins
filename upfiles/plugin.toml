@@ -1,0 +1,31 @@
+# upfiles.com and its sister domains: a captcha and a countdown, then a form whose answer is
+# the file. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "upfiles"
+name = "UpFiles"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = [
+  "upfiles.com",
+  "upfiles.download",
+  "nexnoo.com",
+  "upfion.com",
+  "upfilesgo.com",
+  "upfiles.io",
+  "upfiles.app",
+  "upfilesurls.com",
+]
+# File ids have at least one upper-case letter; the site's own pages have none.
+patterns = [
+  '^https?://(?:www\.)?(?:upfiles\.(?:com|download|io|app)|nexnoo\.com|upfion\.com|upfilesgo\.com|upfilesurls\.com)/(?P<id>[A-Za-z0-9]*[A-Z][A-Za-z0-9]*)/?(?:[?#]|$)',
+]
+
+[features]
+free = "captcha"
+
+[limits]
+free_connections = 1

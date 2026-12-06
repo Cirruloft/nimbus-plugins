@@ -1,0 +1,22 @@
+# uploadcafe.com: a captcha check, then a form whose answer is the file.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "uploadcafe"
+name = "Uploadcafe"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["uploadcafe.com"]
+patterns = ['^https?://(?:www\.)?uploadcafe\.com/(?:download/)?(?P<id>[A-Za-z0-9]+)/?(?:[?#]|$)']
+exclude = [
+  '(?i)^https?://(?:www\.)?uploadcafe\.com/(?:login|register|upload|terms|privacy|contact|faq|dmca|about|pricing|premium|dashboard|download)/?(?:[?#]|$)',
+]
+
+[features]
+free = "captcha"
+
+[limits]
+free_connections = 1

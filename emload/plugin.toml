@@ -1,0 +1,31 @@
+# emload.com (formerly wdupload.com): free downloads with a token of the file page; accounts.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "emload"
+name = "Emload"
+version = "1.0.0"
+api = 4
+author = "Nimbus"
+
+[links]
+domains = ["emload.com", "emload.al", "wdupload.com"]
+patterns = [
+  '(?i)^https?://(?:www\.)?(?:emload\.com|emload\.al|wdupload\.com)/(?:v2/)?file/(?P<id>[A-Za-z0-9\-_]+)(?:/(?P<name>[^/?#]+))?',
+]
+
+[features]
+free = "supported"
+accounts = true
+
+[[errors]]
+match = '>\s*Max Filesize Limit Reached'
+error = "premium_required"
+
+[[errors]]
+match = 'This link only for premium|>\s*This link is for premium only user'
+error = "premium_required"
+
+[[errors]]
+match = "You don't have sufficient funds in your account to cover this purchase"
+error = "premium_required"

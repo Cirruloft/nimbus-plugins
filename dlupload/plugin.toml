@@ -1,0 +1,21 @@
+# dlupload.com: a reCAPTCHA in front of a form whose answer is the file.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "dlupload"
+name = "DLUpload"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["dlupload.com", "dlsharefile.com", "khabarbabal.online"]
+patterns = [
+  '(?i)^https?://(?:www\.)?(?:dlupload\.com|dlsharefile\.com|khabarbabal\.online)/(?:Download/)?file(?:Detail)?/(?P<id>[A-Za-z0-9]+)',
+]
+
+[features]
+free = "captcha"
+
+[limits]
+free_connections = 1

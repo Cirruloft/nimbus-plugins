@@ -1,0 +1,22 @@
+# megawrzuta.pl: uploads of one or more files; the file or archive is the answer to a form.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "megawrzuta"
+name = "Megawrzuta"
+version = "1.0.0"
+api = 11
+author = "Nimbus"
+
+[links]
+domains = ["megawrzuta.pl"]
+patterns = [
+  '(?i)^https?://(?:www\.)?megawrzuta\.pl/download/(?P<id>[a-f0-9]{32})\.html',
+  '(?i)^https?://(?:www\.)?megawrzuta\.pl/(?:[a-z]{2}/)?(?P<id>[a-z0-9]{8,})/?(?:[?#]|$)',
+]
+
+[features]
+free = "supported"
+
+[limits]
+free_connections = 1
