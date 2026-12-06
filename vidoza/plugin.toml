@@ -1,0 +1,27 @@
+# vidoza.net (also vidoza.org, videzz.net): an XFileSharing site for videos. Downloads the original
+# file where the site offers it, else the stream of its player; premium downloads with an account.
+# The steps are in the bundled xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "vidoza"
+name = "Vidoza"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["vidoza.net", "vidoza.org", "videzz.net"]
+patterns = [
+  '^https?://(?:www\.)?(?:vidoza\.net|vidoza\.org|videzz\.net)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '/embed-\.html"'
+error = "offline"

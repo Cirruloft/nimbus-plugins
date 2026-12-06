@@ -1,0 +1,29 @@
+# lulustream.com (also luluvdo.com, luluvid.com, lulu.st, tnmr.org, lulu0.ovh, luluvdoo.com,
+# cdn1.site, lulust.com, luluvido.com, lplaygo.com): an XFileSharing site for videos. Downloads the
+# original file where the site offers it, else the stream of its player; premium downloads with an
+# account. The steps are in the bundled xfilesharing library. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "lulustream"
+name = "Lulustream"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["lulustream.com", "luluvdo.com", "luluvid.com", "lulu.st", "tnmr.org", "lulu0.ovh", "luluvdoo.com", "cdn1.site", "lulust.com", "luluvido.com", "lplaygo.com"]
+patterns = [
+  '^https?://(?:www\.)?(?:lulustream\.com|luluvdo\.com|luluvid\.com|lulu\.st|tnmr\.org|lulu0\.ovh|luluvdoo\.com|cdn1\.site|lulust\.com|luluvido\.com|lplaygo\.com)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '''>\s*Oops! Page Not Found|>\s*Sorry, the page you're looking for doesn't exist'''
+error = "offline"

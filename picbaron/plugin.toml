@@ -1,0 +1,22 @@
+# picbaron.com: an XFileSharing site for pictures. Downloads the picture a page shows; no accounts.
+# The steps are in the bundled xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "picbaron"
+name = "PicBaron"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["picbaron.com"]
+patterns = [
+  '^https?://(?:www\.)?picbaron\.com/(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[limits]
+free_connections = 1

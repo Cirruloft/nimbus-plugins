@@ -1,0 +1,24 @@
+# xvideosharing.com (also vidspeed.space, vidspeed.org, vidspeeds.com, vidspeed.net,
+# vidspeeds.org): an XFileSharing site for videos. Downloads the original file where the site
+# offers it, else the stream of its player; premium downloads with an account. The steps are in the
+# bundled xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "xvideosharing"
+name = "Xvideosharing"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["xvideosharing.com", "vidspeed.space", "vidspeed.org", "vidspeeds.com", "vidspeed.net", "vidspeeds.org"]
+patterns = [
+  '^https?://(?:www\.)?(?:xvideosharing\.com|vidspeed\.space|vidspeed\.org|vidspeeds\.com|vidspeed\.net|vidspeeds\.org)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1

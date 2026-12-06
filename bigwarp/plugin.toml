@@ -1,0 +1,28 @@
+# bigwarp.pro (also bigwarp.io, bigwarp.art, bigwarp.cc): an XFileSharing site for videos.
+# Downloads the original file where the site offers it, else the stream of its player; premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "bigwarp"
+name = "Bigwarp"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["bigwarp.pro", "bigwarp.io", "bigwarp.art", "bigwarp.cc"]
+patterns = [
+  '^https?://(?:www\.)?(?:bigwarp\.pro|bigwarp\.io|bigwarp\.art|bigwarp\.cc)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '>\s*File is no longer available|name="file_code" value=""'
+error = "offline"

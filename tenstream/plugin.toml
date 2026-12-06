@@ -1,0 +1,24 @@
+# tenstream.net (also wavehd.com, bigwings.io): an XFileSharing site for videos. Downloads the
+# original file where the site offers it, else the stream of its player; premium downloads with an
+# account. The steps are in the bundled xfilesharing library. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "tenstream"
+name = "WaveHD"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["tenstream.net", "wavehd.com", "bigwings.io"]
+patterns = [
+  '^https?://(?:www\.)?(?:tenstream\.net|wavehd\.com|bigwings\.io)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1

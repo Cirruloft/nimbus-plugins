@@ -1,0 +1,27 @@
+# ani-stream.com: an XFileSharing site for videos. Downloads the original file where the site
+# offers it, else the stream of its player; no accounts. The steps are in the bundled xfilesharing
+# library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "ani-stream"
+name = "AniStream"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["ani-stream.com"]
+patterns = [
+  '^https?://(?:www\.)?ani-stream\.com/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = false
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '>\s*File deleted|>\s*This file is not available anymore'
+error = "offline"

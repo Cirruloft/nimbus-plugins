@@ -1,0 +1,29 @@
+# streama2z.com (also streama2z.xyz, streama2z.pro): an XFileSharing site for videos. Downloads the
+# original file where the site offers it, else the stream of its player; premium downloads with an
+# account. The steps are in the bundled xfilesharing library. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "streama2z"
+name = "StreamA2Z"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["streama2z.com", "streama2z.xyz", "streama2z.pro"]
+patterns = [
+  '^https?://(?:www\.)?(?:streama2z\.com|streama2z\.xyz|streama2z\.pro)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '>\s*Download disabled!'
+error = "unavailable"
+minutes = 60

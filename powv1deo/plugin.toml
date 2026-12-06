@@ -1,0 +1,24 @@
+# powv1deo.cc (also powvideo.net, powvideo.xyz): an XFileSharing site for videos. Downloads the
+# original file where the site offers it, else the stream of its player; premium downloads with an
+# account. The steps are in the bundled xfilesharing library. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "powv1deo"
+name = "PowVideo"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["powv1deo.cc", "powvideo.net", "powvideo.xyz"]
+patterns = [
+  '^https?://(?:www\.)?(?:powv1deo\.cc|powvideo\.net|powvideo\.xyz)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1

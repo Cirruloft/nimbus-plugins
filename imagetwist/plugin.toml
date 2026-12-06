@@ -1,0 +1,24 @@
+# imagetwist.com (also croea.com, imageshimage.com, imagexport.com, imagenpic.com): an XFileSharing
+# site for pictures. Downloads the picture a page shows; no accounts. The steps are in the bundled
+# xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "imagetwist"
+name = "ImageTwist"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["imagetwist.com", "croea.com", "imageshimage.com", "imagexport.com", "imagenpic.com"]
+patterns = [
+  '^https?://(?:www\.)?(?:imagetwist\.com|croea\.com|imageshimage\.com|imagexport\.com|imagenpic\.com)/(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+  '^https?://(?:\w+\.)?(?:imagetwist\.com|croea\.com|imageshimage\.com|imagexport\.com|imagenpic\.com)/(?:th|i)/\d+/(?P<id>[a-z0-9]{12})',
+]
+
+[features]
+free = "supported"
+accounts = false
+
+[limits]
+free_connections = 1

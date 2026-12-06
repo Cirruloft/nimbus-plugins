@@ -1,0 +1,24 @@
+# vipr.im: an XFileSharing site for pictures. Downloads the picture a page shows; premium downloads
+# with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus; see
+# docs/plugins.md.
+
+[plugin]
+id = "vipr"
+name = "Vipr"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["vipr.im"]
+patterns = [
+  '^https?://(?:www\.)?vipr\.im/(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+  '^https?://(?:\w+\.)?vipr\.im/(?:th|i)/\d+/(?P<id>[a-z0-9]{12})',
+]
+
+[features]
+free = "supported"
+accounts = true
+
+[limits]
+free_connections = 1

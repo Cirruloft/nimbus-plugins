@@ -1,0 +1,23 @@
+# depic.me: an XFileSharing site for pictures. Downloads the picture a page shows; premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "depic"
+name = "Depic"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["depic.me"]
+patterns = [
+  '^https?://(?:www\.)?depic\.me/(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "supported"
+accounts = true
+
+[limits]
+free_connections = 1

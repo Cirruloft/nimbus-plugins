@@ -1,0 +1,24 @@
+# uqload.vc (also uqload.is, uqload.bz, uqload.cx, uqload.net, uqload.ws, uqload.to, uqload.io,
+# uqload.co, uqload.com, uqload.cc): an XFileSharing site for videos. Downloads the original file
+# where the site offers it, else the stream of its player; no accounts. The steps are in the
+# bundled xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "uqload"
+name = "Uqload"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["uqload.vc", "uqload.is", "uqload.bz", "uqload.cx", "uqload.net", "uqload.ws", "uqload.to", "uqload.io", "uqload.co", "uqload.com", "uqload.cc"]
+patterns = [
+  '^https?://(?:www\.)?(?:uqload\.vc|uqload\.is|uqload\.bz|uqload\.cx|uqload\.net|uqload\.ws|uqload\.to|uqload\.io|uqload\.co|uqload\.com|uqload\.cc)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = false
+
+[limits]
+free_connections = 1

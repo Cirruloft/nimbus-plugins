@@ -1,0 +1,23 @@
+# vidnest.live (also vidnest.io): an XFileSharing site for videos. Downloads the original file
+# where the site offers it, else the stream of its player; no accounts. The steps are in the
+# bundled xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "vidnest"
+name = "Vidnest"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["vidnest.live", "vidnest.io"]
+patterns = [
+  '^https?://(?:www\.)?(?:vidnest\.live|vidnest\.io)/(?:d/|e/|v/|f/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = false
+
+[limits]
+free_connections = 1

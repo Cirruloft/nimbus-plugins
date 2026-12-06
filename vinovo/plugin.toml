@@ -1,0 +1,25 @@
+# vinovo.to: videos through the site's file API. Downloads the file after a Cloudflare
+# Turnstile check where the page shows one, else the stream of the player.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "vinovo"
+name = "Vinovo"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = ["vinovo.to", "vinovo.si"]
+patterns = ['^https?://(?:www\.)?(?:vinovo\.to|vinovo\.si)/(?:d|e)/(?P<id>[a-z0-9]{12,})(?:[/?#]|$)']
+
+[features]
+free = "captcha"
+accounts = false
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '(?i)>\s*Video not found|>\s*File Not Found\s*<'
+error = "offline"

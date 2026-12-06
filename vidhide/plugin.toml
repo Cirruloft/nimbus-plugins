@@ -1,0 +1,33 @@
+# vidhide.com (also vidhidepro.com, vidhidehub.com, moflix-stream.click, javplaya.com,
+# filelions.to, filelions.com, filelions.online, filelions.site, alions.pro, azipcdn.com,
+# vidhidepre.com, dlions.pro, playrecord.biz, mycloudz.cc, vidhideplus.com, nikaplayer.com,
+# niikaplayerr.com, vidhidefast.com, seraphinapl.com, taylorplayer.com, dinisglows.com,
+# dingtezuni.com, dintezuvio.com, dhtpre.com, callistanise.com, mivalyo.com, minochinos.com,
+# morencius.com): an XFileSharing site for videos. Downloads the original file where the site
+# offers it, else the stream of its player; premium downloads with an account. The steps are in the
+# bundled xfilesharing library. Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "vidhide"
+name = "Vidhide"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["vidhide.com", "vidhidepro.com", "vidhidehub.com", "moflix-stream.click", "javplaya.com", "filelions.to", "filelions.com", "filelions.online", "filelions.site", "alions.pro", "azipcdn.com", "vidhidepre.com", "dlions.pro", "playrecord.biz", "mycloudz.cc", "vidhideplus.com", "nikaplayer.com", "niikaplayerr.com", "vidhidefast.com", "seraphinapl.com", "taylorplayer.com", "dinisglows.com", "dingtezuni.com", "dintezuvio.com", "dhtpre.com", "callistanise.com", "mivalyo.com", "minochinos.com", "morencius.com"]
+patterns = [
+  '^https?://(?:www\.)?(?:vidhide\.com|vidhidepro\.com|vidhidehub\.com|moflix-stream\.click|javplaya\.com|filelions\.to|filelions\.com|filelions\.online|filelions\.site|alions\.pro|azipcdn\.com|vidhidepre\.com|dlions\.pro|playrecord\.biz|mycloudz\.cc|vidhideplus\.com|nikaplayer\.com|niikaplayerr\.com|vidhidefast\.com|seraphinapl\.com|taylorplayer\.com|dinisglows\.com|dingtezuni\.com|dintezuvio\.com|dhtpre\.com|callistanise\.com|mivalyo\.com|minochinos\.com|morencius\.com)/(?:d/|e/|v/|f/|file/|download/|embed-|embed/)?(?P<id>[a-z0-9]{12})(?:_[a-z])?(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '>\s*Video embed restricted for this domain'
+error = "unavailable"
+minutes = 60

@@ -1,0 +1,32 @@
+# doodstream.com and its mirror domains: videos through the player page, which hands out the
+# address of the file in a second request. Some videos ask for a reCAPTCHA first.
+# Ships with Nimbus; see docs/plugins.md.
+
+[plugin]
+id = "doodstream"
+name = "DoodStream"
+version = "1.0.0"
+api = 1
+author = "Nimbus"
+
+[links]
+domains = [
+  "dood.re", "doods.pro", "dood.so", "doodstream.com", "dood.to", "doodapi.com", "dood.watch",
+  "dood.cx", "doodstream.co", "dood.la", "dood.ws", "dood.pm", "dood.sh", "dood.one",
+  "dood.tech", "dood.wf", "dood.yt", "dooood.com", "ds2play.com", "ds2video.com", "d0o0d.com",
+  "do0od.com", "d0000d.com", "d000d.com", "dood.li", "dood.work", "dooodster.com", "vidply.com",
+  "do7go.com", "all3do.com", "doply.net", "vide0.net", "vvide0.com", "d-s.io", "dsvplay.com",
+  "myvidplay.com", "playmogo.com", "pooop.online",
+]
+patterns = ['^https?://[a-z0-9.-]+/(?P<kind>e|d)/(?P<id>[a-z0-9]+)(?:[/?#]|$)']
+
+[features]
+free = "captcha"
+accounts = false
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '<h1>\s*Oops! Sorry\s*</h1>\s*<p>\s*File you are looking for is not found|<title>\s*Video not found\s*\|\s*DoodStream\s*</title>|<iframe src="/e/"'
+error = "offline"

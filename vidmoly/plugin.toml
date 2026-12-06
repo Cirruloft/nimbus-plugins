@@ -1,0 +1,33 @@
+# vidmoly.me (also vidmoly.biz, vidmoly.to, vidmoly.net): an XFileSharing site for videos.
+# Downloads the original file where the site offers it, else the stream of its player; premium
+# downloads with an account. The steps are in the bundled xfilesharing library. Ships with Nimbus;
+# see docs/plugins.md.
+
+[plugin]
+id = "vidmoly"
+name = "Vidmoly"
+version = "1.0.0"
+api = 6
+author = "Nimbus"
+
+[links]
+domains = ["vidmoly.me", "vidmoly.biz", "vidmoly.to", "vidmoly.net"]
+patterns = [
+  '^https?://(?:www\.)?(?:vidmoly\.me|vidmoly\.biz|vidmoly\.to|vidmoly\.net)/(?:embed-|dl/|d/|w/|v/)?(?P<id>[a-z0-9]{12})(?:[/.?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
+
+[limits]
+free_connections = 1
+
+[[errors]]
+match = '/notice\.php|<title>\s*Video not found'
+error = "offline"
+
+[[errors]]
+match = '<title>\s*Please wait\s*</title>'
+error = "unavailable"
+minutes = 5
