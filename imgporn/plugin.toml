@@ -1,0 +1,20 @@
+[plugin]
+id = "imgporn"
+name = "ImgPorn"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["imgporn.to", "thotdrive.com"]
+patterns = [
+  '^https?://(?:www\.)?(?:imgporn\.to|thotdrive\.com)/(?P<id>[A-Za-z0-9]+)(?:~i)?(?:/(?P<name>[^/?#]+))?/?(?:[?#].*)?$',
+]
+# Pages of the site that are not files.
+exclude = [
+  '^https?://[^/]+/(?:folder|shared|account|upgrade|faq|register|login|terms|privacy|contact|report|api|search|index|error)(?:[/~?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true

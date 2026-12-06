@@ -1,0 +1,20 @@
+[plugin]
+id = "fireload"
+name = "Fireload"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["fireload.com"]
+patterns = [
+  '^https?://(?:www\.)?fireload\.com/(?P<id>[A-Za-z0-9]+)(?:~i)?(?:/(?P<name>[^/?#]+))?/?(?:[?#].*)?$',
+]
+# Pages of the site that are not files.
+exclude = [
+  '^https?://[^/]+/(?:folder|shared|account|upgrade|faq|register|login|terms|privacy|contact|report|api|search|index|error)(?:[/~?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = false

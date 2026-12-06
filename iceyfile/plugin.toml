@@ -1,0 +1,20 @@
+[plugin]
+id = "iceyfile"
+name = "IceyFile"
+version = "1.0.0"
+api = 9
+author = "Nimbus"
+
+[links]
+domains = ["iceyfile.com", "iceyfile.net"]
+patterns = [
+  '^https?://(?:www\.)?(?:iceyfile\.com|iceyfile\.net)/(?P<id>[A-Za-z0-9]+)(?:~i)?(?:/(?P<name>[^/?#]+))?/?(?:[?#].*)?$',
+]
+# Pages of the site that are not files.
+exclude = [
+  '^https?://[^/]+/(?:folder|shared|account|upgrade|faq|register|login|terms|privacy|contact|report|api|search|index|error)(?:[/~?#]|$)',
+]
+
+[features]
+free = "captcha"
+accounts = true
